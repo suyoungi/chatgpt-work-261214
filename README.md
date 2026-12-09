@@ -48,6 +48,17 @@
 | [주요 사건·사고 보고서 양식.hwpx](실습파일_261214/%EC%A3%BC%EC%9A%94%20%EC%82%AC%EA%B1%B4%C2%B7%EC%82%AC%EA%B3%A0%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwpx) | 6장 · 메모를 채워 넣을 빈 양식 |
 | [출입구 미끄럼 사고 예방 보고서 검토용 초안.md](실습파일_261214/%EC%B6%9C%EC%9E%85%EA%B5%AC%20%EB%AF%B8%EB%81%84%EB%9F%BC%20%EC%82%AC%EA%B3%A0%20%EC%98%88%EB%B0%A9%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EA%B2%80%ED%86%A0%EC%9A%A9%20%EC%B4%88%EC%95%88.md) | 2장 · 세 관점 검토 실습용 가상 초안 |
 
+## dot에 맡겨 볼 스킬
+
+ChatGPT의 dot에 맡겨 볼 만한 일을 스킬로 만들었습니다. 강의자료에는 없는 사례입니다. 저장소를 열면 dot이 낸 결과를 옮긴 영상이 먼저 나옵니다.
+
+| 구분 | 스킬 | 하는 일 |
+|---|---|---|
+| 일상 | [leave-bridge-planner](https://github.com/suyoungi/leave-bridge-planner) | 공휴일과 주말에 연가를 붙여 가장 길게 이어서 쉬는 기간을 찾음 |
+| 업무 | [regulation-watch](https://github.com/suyoungi/regulation-watch) | 내가 정한 법령이 지난번 확인 뒤에 바뀌었는지 확인하고 바뀐 조문을 알려 줌 |
+
+설치하는 방법은 각 저장소의 README에 있습니다. regulation-watch는 법령 MCP가 ChatGPT에 연결돼 있어야 합니다.
+
 ## 강의자료 보는 방법
 
 | 하려는 일 | 방법 |
