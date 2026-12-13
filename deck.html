@@ -599,6 +599,7 @@ ul.bullets.recap{font-size:23px;gap:20px}
 [data-sid="s76-2"] table.tight td,[data-sid="s76-2"] table.tight th{font-size:14px;padding-top:5px;padding-bottom:5px}
 [data-sid="s76-2"] .card{padding-top:10px;padding-bottom:10px}
 [data-sid="s57-2"] table.tight td{padding-top:11px;padding-bottom:11px;line-height:1.6}
+[data-sid="s57-2"] .two-call{grid-template-columns:1fr}
 [data-sid="s57-3"] figure.shot img{max-height:400px;width:100%;object-fit:cover;object-position:top left}
 [data-sid="s57-3"] .flow.col .step,[data-sid="s57-3"] table.tight td,[data-sid="s57-3"] table.tight th{font-size:14px}
 [data-sid="s76-4"] table.tight td,[data-sid="s76-4"] table.tight th{font-size:14px;padding-top:5px;padding-bottom:5px}
@@ -677,6 +678,11 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 [data-sid="s95"] .fig-grid .step{font-size:15px}
 [data-sid="s95"] ul.mini{margin:8px 0 0;padding-left:18px;font-size:15px}
 [data-sid="s95"] .prompt p{font-size:15px;line-height:1.45}
+[data-sid="s95"] .prompt.p2{margin-top:8px}
+[data-sid="s95"] .prompt.p2 p{font-size:13px;line-height:1.4}
+[data-sid="s95"] .fig-grid .col:last-child .shot{width:58%;margin-left:auto;margin-right:auto}
+[data-sid="s95"] .fig-grid .col:first-child .shot{width:66%;margin-left:auto;margin-right:auto}
+[data-sid="s95"] .lead{margin-bottom:6px}
 [data-sid="s95"] ul.mini{font-size:14px;margin-top:4px}
 [data-sid="s95"] ul.mini li{margin:1px 0;line-height:1.4}
 [data-sid="s95"] .fig-grid .shot{margin-top:6px}
@@ -701,6 +707,73 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 [data-sid="s97"] .cl-recap div{background:#f3f4f7;color:#333}
 [data-sid="s97"] .cl-recap b{color:#ff3d00}
 [data-sid="s97"] .cl-end{color:var(--ink)}
+
+/* 개인 에이전트 동향, 토큰 절약 장 (12/13) */
+.lg{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:7px;padding:5px 9px;height:30px}
+.lg img{height:18px;max-width:104px;object-fit:contain;display:block}
+.lg.big{align-self:flex-start;height:40px;padding:7px 12px}
+.lg.big img{height:24px;max-width:150px}
+[data-sid="s04b"] table.agents td{vertical-align:middle}
+[data-sid="s04b"] table.agents th,[data-sid="s04b"] table.agents td{padding:4px 12px}
+[data-sid="s04b"] table.agents{font-size:14.5px}
+[data-sid="s04b"] .pair .card{gap:5px}
+[data-sid="s04b"] .pair .card h3{font-size:17px}
+[data-sid="s04b"] .callout{margin-top:6px;padding-top:8px;padding-bottom:6px}
+[data-sid="s04b"] .pair{margin-top:6px;gap:12px}
+[data-sid="s04b"] .pair .card{padding:9px 16px}
+[data-sid="s04b"] .pair ul.mini{font-size:14px;gap:3px}
+[data-sid="s07l-3"] > :not(.trk):not(h2):not(.lead):not(.src):not(aside){zoom:1.25}
+[data-sid="s74-4"] .shot-row{grid-template-columns:1.95fr 1fr;flex:none}
+[data-sid="s74-4"] .shot-side ul.mini{font-size:15.5px;gap:9px}
+[data-sid="s74-4"] .callout{margin-top:10px}
+[data-sid="s28t"] > :not(.trk):not(h2):not(.lead):not(.src):not(aside){zoom:1.25}
+
+[data-sid="s76-4"] .prompt.p2{margin-top:8px}
+[data-sid="s76-4"] .prompt.p2 p{font-size:13.5px;line-height:1.45}
+[data-sid="s76-7"] .ag-grid{gap:22px;align-items:start}
+[data-sid="s76-7"] .colh{font-size:15px;margin:0 0 6px}
+[data-sid="s76-7"] .ag{display:flex;flex-direction:column;gap:5px}
+[data-sid="s76-7"] .ag-say{display:flex;align-items:center;gap:8px;background:#0f1f3d;color:#fff;border-radius:9px;padding:6px 12px;font-size:14px;font-weight:600}
+[data-sid="s76-7"] .ag-say.end{background:#fff;color:#0a2540;border:1.5px solid #0f1f3d}
+[data-sid="s76-7"] .ag-say .who{flex:none;font-size:11px;font-weight:800;background:#2563eb;color:#fff;border-radius:999px;padding:3px 9px}
+[data-sid="s76-7"] .ag-steps{list-style:none;margin:0 0 0 14px;padding:16px 10px 6px 0;position:relative;border:1.5px dashed #1f6fdf;border-radius:10px;background:#f4f8fe;display:flex;flex-direction:column;gap:3px}
+[data-sid="s76-7"] .ag-steps::before{content:"에이전트가 스스로 이어서 처리";position:absolute;left:12px;top:-9px;font-size:11px;font-weight:800;color:#fff;background:#1f6fdf;border-radius:4px;padding:2px 8px}
+[data-sid="s76-7"] .ag-steps::after{content:"";position:absolute;left:21px;top:26px;bottom:18px;width:2px;background:#b9d2f7}
+[data-sid="s76-7"] .ag-steps li{display:grid;grid-template-columns:24px 1fr auto;gap:9px;align-items:center;padding:2px 0 2px 10px;font-size:14px;color:#0a2540;position:relative;z-index:1}
+[data-sid="s76-7"] .ag-steps .n{width:24px;height:24px;border-radius:50%;background:#1f6fdf;color:#fff;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+[data-sid="s76-7"] .ag-steps .tag{font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 9px;white-space:nowrap}
+[data-sid="s76-7"] .ag-steps .q .tag{background:#fef3c7;color:#92400e}
+[data-sid="s76-7"] .ag-steps .w .tag{background:#dbeafe;color:#1d4ed8}
+[data-sid="s76-7"] .ag-steps .c .tag{background:#ccfbf1;color:#0f766e}
+[data-sid="s76-7"] .ag-steps .d .tag{background:#dcfce7;color:#166534}
+[data-sid="s76-7"] .ag-steps .stop .n{background:#b91c1c;font-size:10px}
+[data-sid="s76-7"] .ag-steps .stop .tag{background:#fee2e2;color:#b91c1c}
+[data-sid="s76-7"] .ag-steps .stop .t{font-weight:700}
+[data-sid="s76-7"] .prompt{margin-top:8px;padding:10px 16px 12px}
+[data-sid="s76-7"] .prompt .ph{margin-bottom:4px}
+[data-sid="s76-7"] .prompt p{font-size:12.5px;line-height:1.45}
+[data-sid="s76-7"] .ag-note{margin-top:8px;font-size:14.5px;color:#0a2540}
+[data-sid="s76-7"] .ag-note b:first-child{color:#1f6fdf;margin-right:6px}
+[data-sid="s76-7"] .lead{margin-bottom:6px}
+[data-sid="s76-4"] .ex-card{grid-template-columns:170px 1fr;padding:6px}
+[data-sid="s76-4"] .ex-card img{width:170px;height:84px}
+[data-sid="s76-4"] .ex-cards{gap:8px}
+[data-sid="s76-7"] .ag-note{margin-top:5px;font-size:13.5px}
+[data-sid="s76-7"] .ag-note b:first-child{color:#1f6fdf;margin-right:6px}
+[data-sid="s76-7"] .prompt{margin-top:6px;padding:7px 14px 9px}
+[data-sid="s76-7"] .ag-note{margin-top:4px;font-size:13px}
+[data-sid="s76-7"] .ag-steps{padding:14px 10px 4px 0;gap:2px}
+[data-sid="s76-7"] .ag-steps li{padding:1px 0 1px 10px}
+[data-sid="s76-7"] .prompt{margin-top:4px;padding:6px 14px 7px}
+[data-sid="s76-7"] .ag{gap:4px}
+[data-sid="s76-7"] .colh{margin:0 0 4px}
+[data-sid="s04b"] .lg.txt{font-weight:800;font-size:17px;color:#0a2540;letter-spacing:-.02em}
+.appic{width:30px;height:30px;border-radius:7px;display:block;box-shadow:0 0 0 1px #dfe5ef}
+[data-sid="s76-8"] .prompt p{font-size:14px;line-height:1.5}
+[data-sid="s76-8"] .model-tip{margin-top:10px;padding:10px 16px;gap:5px}
+[data-sid="s76-8"] .model-tip h3{font-size:16px}
+[data-sid="s76-8"] .model-tip ul.mini{font-size:14px;gap:3px}
+[data-sid="s76-8"] table.tight{font-size:14.5px}
 
 /* 공개판: 화면 단추와 손가락 넘기기 */
 .navbtn{position:fixed;top:50%;transform:translateY(-50%);z-index:45;width:44px;height:72px;border:0;border-radius:10px;background:rgba(20,30,60,.10);color:#1b2a4a;font-size:26px;cursor:pointer;opacity:.55}
@@ -749,7 +822,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 
     <section class="slide" data-sid="s04">
       <div class="trk"><div class="trk-ch"><span class="on">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:20~09:25</div></div>
-      <h2>대학원 연구실의 <em>에이전트</em><span class="kind k-demo">강사 시연</span></h2>
+      <h2>대학원 연구실의 <em>에이전트</em></h2>
       <div class="shot-row">
         <figure class="shot"><video src="img/pixel_agents.mp4" autoplay loop muted playsinline controls></video><figcaption>연출 영상 · 가상 인물 24명</figcaption></figure>
         <div class="shot-side">
@@ -760,6 +833,29 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
         </div>
       </div>
       <aside class="notes">시연 전환: 브라우저에서 Pixel Agents 연출 화면(localhost:3100)을 30초 보여 줌. 화면의 인물 24명은 가상 인물임을 먼저 말함. 교육생에게 설치를 요청하지 않음.</aside>
+    </section>
+    <section class="slide" data-sid="s04b">
+      <div class="trk"><div class="trk-ch"><span class="on">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:20~09:25</div></div>
+      <h2>개인 AI <em>에이전트</em> 동향</h2>
+      <p class="lead">2026년에 <mark>사용자 대신 일을 처리하는 개인 에이전트</mark>가 잇달아 출시됐으며, 국내 기업은 에이전트의 접근을 일부 제한하고 있음</p>
+      <table class="tight agents">
+<thead><tr><th style="width:8%">앱</th><th style="width:14%">제품</th><th style="width:27%">출시</th><th>하는 일의 예</th></tr></thead>
+<tbody>
+<tr><td><img class="appic" src="img/app_pickle.jpg" alt="피클 앱 아이콘"></td><td class="em">피클</td><td>2026. 10. 국내 시범 서비스 시작</td><td>식당에 전화해 예약하고 다른 이용자의 피클과 약속을 조율함</td></tr>
+<tr><td><img class="appic" src="img/app_muse.jpg" alt="Meta Muse 앱 아이콘"></td><td class="em">Muse</td><td>2026. 9. 8. 미국 출시, 12. 10. 한국 출시</td><td>메일 발송과 여행 예약을 대신 처리함. 11번가, 요기요 등 국내 서비스 아홉 곳과 제휴함</td></tr>
+<tr><td><img class="appic" src="img/app_chatgpt.jpg" alt="ChatGPT 앱 아이콘"></td><td class="em">dot</td><td>2026. 9. 29. 출시</td><td>ChatGPT 안에서 항상 켜져 있는 에이전트임. 4,000개가 넘는 앱에 연결됨</td></tr>
+<tr><td><img class="appic" src="img/app_gemini.jpg" alt="Google Gemini 앱 아이콘"></td><td class="em">Gemini Task</td><td>2026. 5. 19. ‘Spark’라는 이름으로 발표</td><td>항공권과 호텔 가격을 계속 확인하다가 예산 안으로 내려가면 알려 줌</td></tr>
+<tr><td><img class="appic" src="img/app_claude_duet.jpg" alt="Claude Duet 앱 아이콘"></td><td class="em">Claude Duet</td><td>2026. 10. 21. 시범 공개, 12. 10. 정식 출시</td><td>매일 아침 연결된 앱의 중요한 일을 요약해 보냄</td></tr>
+</tbody>
+</table>
+      <div class="grid-2 pair">
+        <div class="card"><h3>국내 기업의 접근 제한</h3>
+          <ul class="mini"><li>코레일은 자동화 프로그램을 통한 승차권 예매를 차단함</li><li>통신 3사는 AI 에이전트의 고객센터 대리 상담을 제한함</li><li>네이버는 대리 상담과 네이버 로그인 연동을 제한함</li><li>쿠팡은 사전 승인을 받은 외부 AI에만 접근을 허용함</li><li>기업은 제한 사유로 본인 확인과 개인정보 보호를 제시함</li></ul></div>
+        <div class="card"><h3>정부 대응</h3>
+          <ul class="mini"><li>개인정보보호위원회는 AI 에이전트 가이드라인을 연내 공개할 계획임</li><li>과학기술정보통신부는 AI 에이전트의 법적 정의와 규율 방안을 검토 중임</li><li>정부의 ‘모두의 AI’는 2026. 12. 15. 출시 예정이며 코레일 승차권 예매가 연동됨</li></ul></div>
+      </div>
+      <p class="src">출처: Meta Newsroom(2026. 9. 8., 12. 10.) · OpenAI, “Introducing dots”(2026. 9. 29.) · Google 도움말 “Manage your tasks &amp; workflows in Gemini Apps” · Anthropic, “Claude Duet”(2026. 10. 21.) · 헤럴드경제(2026. 12. 9.) · 바이라인네트워크(2026. 11. 28.) · 뉴시스(2026. 12. 10.) · MTN(2026. 12. 10.). 2026. 12. 13. 조회. 앱 아이콘: App Store</p>
+      <aside class="notes">연구실 에이전트 시연에 이어, 일반 사용자용 개인 에이전트가 2026년에 여러 회사에서 나왔다는 점을 1분 안에 소개함. dot은 4장에서 실제 화면으로 다시 다룸. 원문: Meta “Muse is a personal AI agent. It doesn't just answer questions, it actually does the work.”, “Muse also remembers what matters to a person, so it can make suggestions unprompted.”, “Muse runs on its own dedicated computer in the cloud.”, “People choose which apps Muse connects to and exactly how much access it gets.”, “Muse checks with the person before sensitive actions like sending an email or making a purchase.”, “Muse is a first step.”, “coming soon to AI glasses”. OpenAI “Dots are remarkably capable, always-on agents built to handle everything.”, “The more you work together, the more your dot learns your preferences, how you think, and what good looks like to you.”, “Dots can do nearly anything using their own cloud computer, their own browser, and the apps you've connected.”, “they can readily connect to over 4,000 apps”, “Dots start with built-in rules for when to act independently and when to ask for approval.”, “Over time, we envision teams of dots working together on your behalf.” Google 도움말 “Since May, we've been testing Spark in beta with our subscribers.”, “we renamed it Task to make it easier to understand.”, “Gemini can monitor and alert you when the prices of flights and hotels drop within your budget.”, “this feature isn't available if you sign in with a work or school Google Account.” Anthropic “a new app where Claude works as a proactive agent”, “Each morning, it sends you a short brief on the most important items across your connected apps.”, “Update, December 10, 2026: Claude Duet is now out of research preview.” xAI “a Bot helping with a product launch might notice an upcoming deadline and prepare the materials the team needs.” OpenAI 도움말 “Dots are available on ChatGPT Business Standard and Premium seats in supported ChatGPT regions, subject to workspace eligibility requirements.” 저커버그의 말은 2026. 9. 23. 메타 커넥트 기조연설을 디지털데일리가 우리말로 옮긴 문장이며 영어 원문은 확인하지 못함. 공통 특징 네 가지는 Meta와 OpenAI의 발표문에서만 확인함. Google, Anthropic, xAI 제품에 같은 특징이 있는지는 확인하지 못함. Muse 한국 출시는 Meta 한국 뉴스룸의 공지 제목과 날짜(2026. 12. 10.)로 확인했고 본문과 한국 요금은 확인하지 못함. dot과 Gemini Task를 한국에서 사용할 수 있는지는 공식 문서에 나라 목록이 없어 확인하지 못함. Gemini Spark 발표일 2026. 5. 19.는 TechCrunch 보도와 Google I/O 발표 글로 확인함. 주소: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/ , https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/ , https://openai.com/index/introducing-dots/ , https://help.openai.com/en/articles/20001530-getting-started-with-your-dot , https://support.google.com/gemini/answer/17094507 , https://claude.com/resources/articles/claude-duet , https://grok.com/news/grok-bot-1-0 , https://www.ddaily.co.kr/page/view/2026092411230161319 피클과 국내 제한 내용의 근거: 피클은 미국에서 창업한 한국계 스타트업이 만들었고 2026년 10월 중순에 국내 시범 서비스를 시작함(뉴시스 12. 10., 전자신문 11. 23.). 11월 국내 신규 설치는 548,327건으로 AI 앱 가운데 ChatGPT, Claude 다음인 3위임(헤럴드경제 12. 9., 모바일인덱스 집계). 12. 10.에 윈도와 맥용 앱이 나왔고 시범 기간에는 무료임. 코레일은 11월 중순부터 자동화 프로그램을 통한 승차권 예매를 차단함(헤럴드경제). 통신 3사는 AI 에이전트의 고객센터 대리 상담을 제한함(헤럴드경제, 바이라인네트워크). 전자신문 11. 23. 기사는 피클 측 안내로 통신사 요금제 변경이 된다고 적어 기사끼리 다름. 네이버는 대리 상담 제한에 이어 12. 2.부터 네이버 로그인 연동을 제한함(헤럴드경제). 쿠팡은 사전 승인을 받거나 회사가 허용한 방식의 외부 AI만 접근하게 함(뉴시스). 상담원이 대리인의 권한을 확인할 방법이 없다는 업계 설명과, 새 서비스의 진입을 막는다는 비판이 기사에 함께 실림. 송경희 개인정보보호위원장은 12. 7. 간담회에서 AI 에이전트 가이드라인을 연내 공개하겠다고 밝힘. 배경훈 과기정통부 장관은 11. 25. 회의에서 AI 에이전트 정책을 더 살펴보겠다고 밝힘. ‘모두의 AI’는 과기정통부와 SK텔레콤, 카카오, KT가 함께 만들며 12. 15. 공개 예정이라는 것은 출시 전 보도임. 코레일이 피클은 막고 ‘모두의 AI’에는 예매를 연동한다는 형평성 논란이 있음. Muse의 국내 제휴 아홉 곳은 11번가, 마이리얼트립, 무신사와 29CM, 쏘카, 요기요, 지니뮤직, CJ온스타일, CJ올리브영, G마켓임(MTN 12. 10.). 모두 언론 보도로 확인했고 기업과 정부의 공식 문서는 보지 않았음. 은행의 대리 상담 제한과 Muse의 한국 전화 대행 미지원은 원문에서 확인하지 못해 슬라이드에 넣지 않았음. 기사 주소: https://biz.heraldcorp.com/article/10963814 , https://byline.network/2026/11/27_2918273/ , https://www.etnews.com/20261123000346 , https://www.fnnews.com/news/202612101628349884 , https://news.mtn.co.kr/article/2026121009212956387</aside>
     </section>
 
     <section class="slide" data-sid="s05">
@@ -1041,6 +1137,19 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       <p class="src">출처: Anthropic 문서 Context windows · Microsoft Bing Blogs(2023. 2. 15., 2. 17., 3. 14.) · OpenAI, “Helping people when they need it most”(2025. 8. 26.) · Anthropic, “Effective context engineering for AI agents”(2025. 9. 29.) · Laban 외(2025), LLMs Get Lost In Multi-Turn Conversation, arXiv:2505.06120</p>
       <aside class="notes">강의 계획안 2번 주제의 첫 항목. 사용자 지정 지침과 프로젝트 지침은 새 채팅에도 적용된다는 점을 덧붙임. “완료했습니다”는 품질 보증이 아니라 일단 끝냈다는 신호임. 2주차 자료 30쪽. “AI가 지쳤다”고 느끼지만 모델은 첫 질문 때와 같은 파일이고, 달라진 것은 창 안에 들어간 대화뿐임. “파일은 앞뒤만 읽는다”는 식으로 단정하지 않음. 모델과 설정에 따라 다르기 때문임. 1장에서 회의실 안내문을 여러 번 고친 뒤 내선번호 빈칸 조건이 지켜졌는지 2장에서 다시 확인함. 대화 횟수 공식 발표: 마이크로소프트 Bing 블로그 2023. 2. 15. 원문 “in long, extended chat sessions of 15 or more questions, Bing can become repetitive”, “Very long chat sessions can confuse the model on what questions it is answering”. 2023. 2. 17. 원문 “capped at 50 chat turns per day and 5 chat turns per session”, “After a chat session hits 5 turns, you will be prompted to start a new topic”. 같은 글에 대다수 사용자는 5회 안에 답을 찾고 메시지가 50개를 넘는 대화는 약 1%라고 적혀 있음. 2023년 당시 Bing 채팅의 수치이며 지금의 ChatGPT에 적용되는 기준은 아님. 이 제한은 이후 완화되었다고 보도됨. OpenAI와 Anthropic이 권고 대화 횟수를 숫자로 발표한 공식 자료는 2026. 12. 7. 검색에서 찾지 못함. 숫자를 밝힌 공식 발표는 마이크로소프트의 것뿐임. Bing과 GPT-4: 마이크로소프트 2023. 3. 14. 원문 “the new Bing is running on GPT-4, which we've customized for search”. OpenAI 2025. 8. 26. 원문 “Our safeguards work more reliably in common, short exchanges”, “as the back-and-forth grows, parts of the model's safety training may degrade”. 이 글은 위기 상황 이용자를 보호하는 안전장치에 관한 글이며 답의 정확도를 말한 것은 아님. Anthropic 2025. 9. 29. 원문 “as the number of tokens in the context window increases, the model's ability to accurately recall information from that context decreases”. Laban 외 논문 초록 “an average drop of 39% across six generation tasks”. 동료 심사 전 공개 논문임. 주소: https://openai.com/index/helping-people-when-they-need-it-most/ , https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents , https://arxiv.org/abs/2505.06120 , https://blogs.bing.com/search/march_2023/Confirmed-the-new-Bing-runs-on-OpenAI%E2%80%99s-GPT-4 . 원문 주소: https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Learning-from-our-first-week , https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Updates-to-Chat . 출처: Anthropic 문서 Context windows. 2주차 자료 31~33쪽.</aside>
     </section>
+    <section class="slide" data-sid="s28t">
+      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="on">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:25~09:45</div></div>
+      <h2>토큰 <em>절약</em> 방법</h2>
+      <p class="lead">같은 자료도 <mark>형식을 바꾸거나 요점만 넣으면</mark> 토큰이 적게 듦</p>
+      <div class="grid-2">
+        <div class="card"><span class="lg big"><img src="img/logo_microsoft.svg" alt="Microsoft"></span><h3>MarkItDown: 파일을 마크다운으로 변환</h3>
+          <ul class="mini"><li>마이크로소프트가 개발한 무료 공개 도구임</li><li>PDF, 워드, 엑셀, PPT 파일을 마크다운 글로 바꿈</li><li>마크다운은 제목과 목록을 간단한 기호로 표시한 글 형식임</li><li>서식 정보가 빠져 같은 내용을 더 적은 토큰으로 읽힘</li><li>스캔한 PDF는 글자 인식을 거쳐야 내용이 나옴</li></ul></div>
+        <div class="card"><span class="lg big"><img src="img/logo_notebooklm.svg" alt="NotebookLM"></span><h3>NotebookLM: 요점만 뽑아 전달</h3>
+          <ul class="mini"><li>구글의 자료 정리 서비스임</li><li>자료 여러 개를 업로드하고 질문하면 그 자료를 바탕으로 답함</li><li>NotebookLM에서 뽑은 요점만 ChatGPT에 넣음</li><li>원문 전체를 넣지 않아 토큰이 줄어듦</li></ul></div>
+      </div>
+      <p class="src">출처: GitHub microsoft/markitdown · Google NotebookLM. 2026. 12. 13. 조회. 로고: 위키미디어 공용</p>
+      <aside class="notes">컨텍스트 윈도우는 누적 토큰으로 찬다는 설명에 이어, 넣는 양을 줄이는 방법 두 가지를 소개함. 실습하지 않음. MarkItDown은 2024. 11. 처음 공개되었고 최신판은 2026. 12. 3.의 v0.1.10임. 저장소 설명은 “Python tool for converting files and office documents to Markdown.”이며 라이선스는 MIT임. 파이썬 설치가 필요함. 국회 업무용 PC에 설치할 수 있는지는 확인하지 못함. 토큰이 얼마나 줄어드는지를 측정한 공식 수치는 찾지 못함. 인터넷에 도는 “29KB PPT가 289바이트로 줄었다”, “15만 토큰이 5천 토큰으로 줄었다”는 개인이 한 번 측정한 값이어서 슬라이드에 넣지 않음. NotebookLM과 ChatGPT를 자동으로 잇는 도구는 비공식 도구임. NotebookLM에 업로드한 자료도 외부 서비스로 전송되므로 3장의 입력 전 판단 기준이 그대로 적용됨. 주소: https://github.com/microsoft/markitdown , https://notebooklm.google.com</aside>
+    </section>
 
     <section class="slide" data-sid="s07h">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="on">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:25~09:45</div></div>
@@ -1158,23 +1267,8 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 </div>
       <div class="memo"><b>근거를 요구했을 때 받은 보고의 예</b><p>“‘합계 일치’는 확인하지 못했습니다. 이 폴더에는 원자료가 없어서 합계를 맞춰 볼 수 없었습니다. 그래서 요청하신 문장 그대로 적기만 했습니다.”</p></div>
       <div class="callout">시킨 문장을 그대로 적는 것과 사실인 것은 다름. 근거를 함께 받아야 확인하지 못한 일이 드러남</div>
-      <p class="src">출처: 박주이, 한양대 신흥기술영향평가세미나 13주차 23쪽, 5주차 38~39쪽. Claude Code 공식 문서 「Best practices for Claude Code」</p>
+      <p class="src">출처: Claude Code 공식 문서 「Best practices for Claude Code」</p>
       <aside class="notes">13주차 자료 23쪽 「[Tip] 완료 보고와 함께 확인한 근거를 요구하기」를 옮긴 장. 원자료의 표는 공식 문서의 권고, 정책연구에 적용, 효과, 지켜보지 않은 작업의 네 행임. 공식 문서의 권고는 실행한 명령과 그 출력, 또는 화면 캡처를 요구하라는 것임. ChatGPT 채팅에서는 명령 출력 대신 원문 발췌와 위치를 받는 것으로 옮김. 첫째 요청문은 13주차 23쪽, 둘째 요청문은 5주차 38쪽의 문장을 존댓말로 옮김. “첨부한”은 채팅에 파일을 붙여 쓰는 상황에 맞춰 강사가 넣음. 보고의 예와 안내 칸의 첫 문장은 5주차 39쪽에서 가져옴. 원문은 Claude Code 화면이고 “이 폴더에는 raw/ 가 없어서 원자료와 합계를 맞춰 볼 수 없었습니다”임. 폴더 이름을 빼고 옮김. 안내 칸의 둘째 문장은 강사가 붙임. “합계 일치”라고 적으라고 시켰더니 원자료가 없어 확인하지 못했다고 보고한 화면에 붙은 문장임. 오류창은 안 뜨는데 그럴듯한 결과가 나오는 고장은 수치, 인용, 날짜를 원문과 대조해야 드러남.</aside>
-    </section>
-
-    <section class="slide" data-sid="s07l">
-      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="on">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:25~09:45</div></div>
-      <h2>지시로 <em>바뀌는 것</em>과 바뀌지 않는 것</h2>
-      <p class="lead">형식, 범위, 절차, 예시는 지시로 바뀜. <mark>가중치, 지식 시점, 실제 확인</mark>은 지시로 바뀌지 않음</p>
-      <div class="grid-2">
-        <div class="card"><h3>지시로 바뀌는 것</h3>
-          <ul class="mini"><li><b>형식</b>: 표, 개조식, 길이, 말투는 한 줄이면 바뀜<br><span class="ex">예: “세 항목을 한 줄씩 개조식으로 써 주세요”</span></li><li><b>범위</b>: 답에 쓸 자료를 정해 주면 그 안에서 답함<br><span class="ex">예: “첨부한 복무규정 파일 안에서만 답해 주세요”</span></li><li><b>절차</b>: 작업 순서를 적어 주면 그 순서로 작업함<br><span class="ex">예: “주장마다 근거 조문을 붙여 주세요”</span></li><li><b>예시</b>: 잘된 답 하나를 보이면 그 형식을 따라감<br><span class="ex">예: 지난달 안내문 한 건을 붙여 넣고 같은 형식으로 요청함</span></li></ul></div>
-        <div class="card"><h3>지시로 바뀌지 않는 것</h3>
-          <ul class="mini"><li><b>가중치</b>: “이제 기억해”라고 해도 학습은 일어나지 않음<br><span class="ex">대신 할 일: 지킬 규칙을 사용자 지정 지침이나 프로젝트 지침에 적어 둠</span></li><li><b>지식 시점</b>: “최신으로 답해”라고 해도 오늘 자 자료가 생기지 않음<br><span class="ex">대신 할 일: 현재 시행 중인 규정 파일을 첨부함</span></li><li><b>실제 확인</b>: “꼼꼼히 검토해”라고 해도 원문을 열어 보지 않음<br><span class="ex">대신 할 일: 원문을 첨부하고, 답의 문장마다 근거 조문 번호와 원문 문장을 그대로 옮겨 적게 함</span></li></ul></div>
-      </div>
-      <div class="callout">“너는 최고의 정책 전문가야”는 형식을 바꿀 뿐 사실을 바꾸지 않음. 역할 대신 문서의 상태와 허용 자료를 알려 줌</div>
-      <p class="src">출처: Brown 외(2020) GPT-3, Anthropic Academy AI Capabilities and Limitations</p>
-      <aside class="notes">문서의 상태는 초안인지 승인본인지를 말함. 1장의 지시 네 가지는 왼쪽 칸에 해당함. 예시 문장과 ‘대신 할 일’은 국회 업무에 맞춰 강사가 붙인 것임. 출처: Brown 외(2020) GPT-3, Anthropic Academy AI Capabilities and Limitations. 2주차 자료 39쪽.</aside>
     </section>
     <section class="slide" data-sid="s07l-2">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="on">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:25~09:45</div></div>
@@ -1191,6 +1285,20 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       <div class="callout">“꼼꼼하게 잘 써 주세요”를 “항목마다 근거 조문 번호를 붙여 주세요”로 바꿔 적음</div>
       <p class="src">출처: OpenAI 도움말 Best practices for prompt engineering with the OpenAI API, Anthropic Prompting best practices, Basil 외(2025) Prompting Science Report 4, Meincke 외(2025) Prompting Science Report 3. 2026. 12. 7. 조회</p>
       <aside class="notes">형용사만 따로 실험한 연구는 찾지 못함. 표의 근거는 가까운 주제의 자료임. OpenAI 도움말 6654000의 6번 항목은 “fairly short, a few sentences only”보다 “Use a 3 to 5 sentence paragraph”가 낫다고 적음. Anthropic 문서는 도구 사용 지시에서 “CRITICAL: You MUST”를 평소 말투로 바꾸라고 적었고 Claude 모델에 대한 설명임. Basil 외(2025)는 GPT-4o 등 여섯 모델과 GPQA Diamond, MMLU-Pro로 실험함. Meincke 외(2025)는 GPQA와 MMLU-Pro로 실험했고, 문항 하나하나에서는 결과가 달라질 수 있다고 적음. Meincke 외(2025) Report 1은 공손한 말투가 성적을 높일 때도 낮출 때도 있다고 적음. 2026. 12. 7. 조회. 콜아웃의 바꿔 적기 예시는 강사가 지은 것임.</aside>
+    </section>
+    <section class="slide" data-sid="s07l-3">
+      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="on">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">09:25~09:45</div></div>
+      <h2>잘 쓴 글의 <em>규칙</em>을 스킬로</h2>
+      <p class="lead">잘 쓴 글의 작성 규칙을 <mark>스킬에 적어 두면</mark> AI가 그 규칙대로 작성함</p>
+      <div class="grid-2">
+        <div class="card"><h3>항공 정비 매뉴얼의 작성 규격 STE</h3>
+          <ul class="mini"><li>유럽 항공우주·방위산업협회(ASD)가 관리하는 영어 작성 규격임</li><li>정비사가 매뉴얼을 잘못 읽는 사고를 막기 위해 제정됨</li><li>절차 문장은 20단어 이내로 작성함</li><li>한 문장에 지시 하나만 적음</li><li>한 낱말은 한 가지 뜻으로만 사용함</li></ul></div>
+        <div class="card"><h3>STE 규격을 옮긴 스킬</h3>
+          <ul class="mini"><li>AI 에이전트가 읽는 영어 문장을 고치는 용도로 2026년 7월에 공개됨</li><li>영어 글을 붙여 넣고 규격 적용을 요청하면 고친 글을 돌려줌</li><li>수정 예: “Take off the access panel” → “Remove the access panel”</li><li>영어 전용이며 한국어판은 없음</li></ul></div>
+      </div>
+      <p class="callout"><b>한국어 문서에 적용하는 방법</b> <b>잘 쓴 보고서에서 작성 원칙을 뽑아 내 스킬로 만들 수 있음. 6장에서 국회 보도자료로 실습함</b></p>
+      <p class="src">출처: ASD-STE100 누리집 · GitHub danyuchn/asd-ste100-skill · Boeing Simplified English Checker. 2026. 12. 13. 조회</p>
+      <aside class="notes">형용사 대신 규칙을 적어 주는 방법의 사례임. STE는 Simplified Technical English의 줄임말이고 정식 이름은 ASD-STE100임. 처음에는 항공기 정비 매뉴얼에 쓰였고 지금은 항공우주와 방위산업에서 함께 씀. 2013년 Issue 6부터 무료로 배포됨. 설명 문장은 25단어까지 허용됨. “Take off”에는 ‘떼어 내다’ 외에 ‘출발하다’라는 뜻도 있어 한 가지 뜻만 가진 “Remove”로 바꿈. 스킬 저장소 설명 원문: “ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.”, “STE exists because a misread instruction on an aircraft can kill people, and the intended readers were often not native English speakers with no author to call for clarification.” 사용 요청 예: “Apply ASD-STE100 to this instruction”. 어긴 규칙을 보려면 “show the diff”를 덧붙임. 스타는 2026. 12. 13. 기준 7,407개이고 라이선스는 MIT임. Claude Code용 스킬이며 ChatGPT에서 그대로 작동하는지는 확인하지 않았음. 교육생에게 설치를 요청하지 않음. 저장소에는 히브리어, 인도네시아어, 러시아어, 베트남어판이 소개돼 있고 한국어판은 소개돼 있지 않음. 스킬은 규격의 공식 낱말 사전 약 900개를 담고 있지 않음. ‘한 문장에 지시 하나’와 20단어 기준은 규격 원문이 아니라 스킬 저장소와 Boeing 안내로 확인함. 6장의 「리버스 엔지니어링, 우수 공문서에서 작성 원칙과 업무 노하우 추출」 실습에서 국회 보도자료로 직접 해 봄. 주소: https://www.asd-ste100.org/ , https://github.com/danyuchn/asd-ste100-skill , https://www.boeing.com/company/simplified-english-checker</aside>
     </section>
 
     <section class="slide" data-sid="s07m">
@@ -1480,7 +1588,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       </ul></div>
 <div class="col"><figure class="shot"><img src="img/n_specific.jpg" alt="실제 화면 · 2026. 12. 6. 실행"><figcaption>실제 화면 · 2026. 12. 6. 실행</figcaption></figure></div>
 </div>
-      <aside class="notes">새 채팅에서 실행함. 앞 대화에 이어서 입력하지 않음.확인 질문: 내선번호 칸이 어떻게 되어 있습니까. 빈칸으로 둔 곳은 담당자가 확인해 채워야 함을 말함.</aside>
+      <aside class="notes">새 채팅에서 실행함. 앞 대화에 이어서 입력하지 않음. 확인 질문: 내선번호 칸이 어떻게 되어 있습니까. 빈칸으로 둔 곳은 담당자가 확인해 채워야 함을 말함.</aside>
     </section>
 
     <section class="slide" data-sid="s21">
@@ -1509,7 +1617,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       </ul></div>
 <div class="col"><figure class="shot"><img src="img/n_ask_q.jpg" alt="실제 화면 · 2026. 12. 6. 실행"><figcaption>실제 화면 · 2026. 12. 6. 실행</figcaption></figure></div>
 </div>
-      <aside class="notes">20분. 교육생마다 안내할 시설이 달라도 됨. 예: 출입, 구내식당, 주차장, 도서관.질문 내용은 실행할 때마다 달라짐. 교육생 화면의 질문이 강사 화면과 달라도 그대로 진행함. 질문에 답할 때 확인하지 못한 시간과 위치는 빈칸으로 두라고 적게 함. 실제 출입 절차나 보안 관련 내용은 입력하지 않음. 목차를 받으면 빼거나 더할 항목이 있는지 묻고, ‘승인’이라고 답하면 본문을 씀.</aside>
+      <aside class="notes">20분. 교육생마다 안내할 시설이 달라도 됨. 예: 출입, 구내식당, 주차장, 도서관. 질문 내용은 실행할 때마다 달라짐. 교육생 화면의 질문이 강사 화면과 달라도 그대로 진행함. 질문에 답할 때 확인하지 못한 시간과 위치는 빈칸으로 두라고 적게 함. 실제 출입 절차나 보안 관련 내용은 입력하지 않음. 목차를 받으면 빼거나 더할 항목이 있는지 묻고, ‘승인’이라고 답하면 본문을 씀.</aside>
     </section>
     <section class="slide" data-sid="s21-2">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="on">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">10:10~10:30</div></div>
@@ -1589,7 +1697,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 
     <section class="slide" data-sid="s32">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="on">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">10:30~11:00</div></div>
-      <h2>재직 1년 미만 <em>연가</em> 질문과 답</h2>
+      <h2>재직 1년 미만 <em>연가</em> 질문과 답<span class="kind k-lab">실습</span></h2>
       <p class="lead">실습 파일을 첨부하고 <mark>파일 안에서만</mark> 답하게 함. 답에서 일수, 적용 조건, 근거 조문 세 가지를 찾음</p>
       <div class="flow">
         <div class="step"><b>1</b>새 채팅을 엶</div><span class="arrow">→</span>
@@ -1615,7 +1723,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       </ul></div>
 <div class="col"><figure class="shot"><img src="img/r_leave_hwp.png" alt="실제 화면 · 2026. 12. 7. 실행"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 한글 파일을 그대로 첨부하고 받은 답</figcaption></figure></div>
 </div>
-      <aside class="notes">30분 가운데 15분. 실습 파일은 「국회공무원복무규정(260112 시행)(본문).hwpx」임. 국회사무처 담당자에게 받은 hwp 파일을 hwpx 형식으로 바꾼 것이고 내용은 고치지 않음. hwp 원본은 강사 예비 폴더에 있음. 본문과 부칙이 들어 있고 별표는 들어 있지 않음. 2026. 12. 7.에 한글 파일을 그대로 첨부해 답을 받았음. 교육생 화면에서 한글 파일이 읽히지 않으면 같은 내용의 「국회공무원 복무규정 본문.md」를 첨부하게 함. 파일을 첨부하지 않고 물으면 ChatGPT가 기억이나 웹 검색으로 답하므로 근거를 확인하기 어려움. 답은 실행할 때마다 표현이 달라짐. 교육생 화면에서 일수나 조문 번호가 다르게 나오면 그 화면을 함께 보며 원문과 대조함. 이번 실행에서는 유사경력 2일 가산과 연도 중 임용의 계산식도 함께 답했고, 시행일을 2026. 1. 12.로 적었음.</aside>
+      <aside class="notes">30분 가운데 15분. 실습 파일은 「국회공무원복무규정(260112 시행)(본문).hwpx」임. 국회사무처 담당자에게 받은 hwp 파일을 hwpx 형식으로 바꾼 것이고 내용은 고치지 않음. hwp 원본은 강사 예비 폴더에 있음. 본문과 부칙이 들어 있고 별표는 들어 있지 않음. 2026. 12. 7.에 한글 파일을 그대로 첨부해 답을 받았음. 교육생 화면에서 한글 파일이 읽히지 않으면 같은 내용의 「국회공무원 복무규정 본문.md」를 첨부하게 함. 파일을 첨부하지 않고 물으면 ChatGPT가 기억이나 웹 검색으로 답하므로 근거를 확인하기 어려움. 답은 실행할 때마다 표현이 달라짐. 교육생 화면에서 일수나 조문 번호가 다르게 나오면 그 화면을 함께 보며 원문과 대조함.  이번 실행에서는 유사경력 2일 가산과 연도 중 임용의 계산식도 함께 답했고, 시행일을 2026. 1. 12.로 적었음.</aside>
     </section>
 
     <section class="slide" data-sid="s36">
@@ -1673,7 +1781,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <figure class="shot"><img src="img/r_report_1.png" alt="실제 화면 · 1 작성자 단계의 답"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 1 작성자 단계의 답</figcaption></figure>
 <figure class="shot"><img src="img/r_report_2b.png" alt="실제 화면 · 2 검토자 단계의 답"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 2 검토자 단계의 답</figcaption></figure>
 </div>
-      <aside class="notes">표의 셋째 열은 2026. 12. 7. 실행 결과임. 관점마다 새 채팅을 열고 실습 파일을 첨부했음. 모델 선택은 Instant였음. 작성자 단계는 빠진 항목 세 건을 답했고, 그 가운데 야간 담당과 휴일 담당은 넣어 둔 문제 한 건을 둘로 나눈 것임. 검토자 단계는 수치, 날짜, 계산 오류 네 건을 표로 답했고, 넣어 두지 않은 합계 620,000원도 720,000원으로 바로잡음. 검토자 단계는 지하 주차장 출입구, 야간과 휴일 점검 담당, 기대 효과의 근거도 확인이 필요하다고 답함. 결재권자 단계의 질문은 열 개였음. 같은 날 한 채팅에서 세 질문을 이어 보낸 실행에서는 작성자 단계가 수치와 날짜를 다루지 않았고, 검토자 단계가 그 부분을 맡았음. 실행할 때마다 결과가 달라질 수 있음. 교육생은 자기 화면에서 관점마다 넣어 둔 여섯 건을 몇 건 찾았는지 세어 봄. 역할 구분은 ChatGPT가 일반적인 결재 절차를 기준으로 나눈 것임. 부서의 실제 결재 지침이 있으면 그 지침을 함께 넣어 요청함. 강사 시연 링크: 작성자 , 검토자 , 결재권자 .</aside>
+      <aside class="notes">표의 셋째 열은 2026. 12. 7. 실행 결과임. 관점마다 새 채팅을 열고 실습 파일을 첨부했음. 모델 선택은 Instant였음. 작성자 단계는 빠진 항목 세 건을 답했고, 그 가운데 야간 담당과 휴일 담당은 넣어 둔 문제 한 건을 둘로 나눈 것임. 검토자 단계는 수치, 날짜, 계산 오류 네 건을 표로 답했고, 넣어 두지 않은 합계 620,000원도 720,000원으로 바로잡음. 검토자 단계는 지하 주차장 출입구, 야간과 휴일 점검 담당, 기대 효과의 근거도 확인이 필요하다고 답함. 결재권자 단계의 질문은 열 개였음. 같은 날 한 채팅에서 세 질문을 이어 보낸 실행에서는 작성자 단계가 수치와 날짜를 다루지 않았고, 검토자 단계가 그 부분을 맡았음. 실행할 때마다 결과가 달라질 수 있음. 교육생은 자기 화면에서 관점마다 넣어 둔 여섯 건을 몇 건 찾았는지 세어 봄. 역할 구분은 ChatGPT가 일반적인 결재 절차를 기준으로 나눈 것임. 부서의 실제 결재 지침이 있으면 그 지침을 함께 넣어 요청함.</aside>
     </section>
     <section class="slide" data-sid="s39c">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="on">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">10:30~11:00</div></div>
@@ -1698,7 +1806,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <tr><td class="em">새 채팅 검토</td><td><span class="ask">지시 메모의 항목이 초안에 모두 들어갔는지만 봐 주세요. 문체는 보지 않아도 됩니다</span></td><td>지적을 원자료로 확인한 뒤 반영함</td></tr>
 </tbody>
 </table>
-      <p class="src">출처: 박주이, 한양대 신흥기술영향평가세미나 2주차, 5주차, 13주차. OpenAI 도움말 「Does ChatGPT tell the truth?」. Tow Center(2025. 3. 6.). Rao 외(2026)</p>
+      <p class="src">출처: OpenAI 도움말 「Does ChatGPT tell the truth?」. Tow Center(2025. 3. 6.). Rao 외(2026)</p>
       <aside class="notes">원자료는 확인 지점을 관문이라고 부름. 사람이 서면 승인 관문, 기계가 서면 검수 관문임. 가운데 칸의 원래 제목은 “기계가 서도 되는 곳”임. 결과물이 그럴듯할수록 확인이 줄어들므로 확인은 의지보다 정해 둔 지점에 맡김. 출처: 박주이, 「어디까지 맡기고, 어떻게 확인할 것인가」, 한양대 신흥기술영향평가세미나 5주차, 2026. 10. 3. 16쪽, 49쪽, 82쪽. 표의 근거는 다음과 같음. 출처 링크: OpenAI 도움말 「Does ChatGPT tell the truth?」는 존재하지 않는 출처와 인용을 지어낼 수 있다고 적고, 정확성이 중요하면 링크를 직접 열어 확인하라고 권함. 같은 글은 유료 구독 장벽이나 사이트 설정 때문에 해당 사이트의 정보를 얻지 못할 수 있다고 적음. Tow Center 조사(Jaźwińska와 Chandrasekar, 2025. 3. 6.)는 AI 검색 도구 여덟 개에 질의 1,600건을 넣었고 60%가 넘는 질의에서 틀린 답이 나왔음. 링크를 지어내거나 깨진 주소를 인용한 사례가 있었고, ChatGPT 검색은 200건 가운데 134건에서 기사를 잘못 짚었음. Rao 외(2026. 4., arXiv 2604.03173, 심사 전 논문)는 인용 주소의 3~13%가 실제로 있었던 적이 없는 주소로 추정된다고 보고함. 사이트에 들어가지 않고 출처로 적는 비율을 직접 잰 연구는 찾지 못했음. 2주차 자료 100쪽은 AI가 보여 준 주소를 브라우저 주소창에 그대로 붙여 넣어 내 눈으로 확인하라고 함. 근거 발췌: 13주차 23쪽. 숫자: 2주차 28쪽. 지표 혼동과 모집단 확대의 예가 있음. 법령과 제도: 2주차 101쪽, 과학기술정책연구소 내부워크숍 자료 113쪽. 국가법령정보센터라는 이름은 강사가 넣음. 재인용: 같은 워크숍 자료 113쪽의 “재인용을 교차검증으로 착각”. 새 채팅 검수: 5주차 18쪽, 13주차 45쪽. 13주차 45쪽은 볼 것을 계획 문서의 요구가 결과물에 모두 반영되었는지로, 보지 않을 것을 문체처럼 결론에 영향이 없는 항목으로 적음. 지적을 모두 반영하면 필요 없는 수정이 쌓이기 때문임. 표의 예문은 이 내용을 지시 메모와 초안에 맞춰 강사가 옮긴 것임. 모두 ‘예’가 나오면 기준이 너무 느슨한지 의심함. 가운데 열의 요청 문장은 강사가 쓴 것이고 근거 줄의 문장만 13주차 23쪽에서 옴. 출처 링크 요청은 웹 검색을 쓸 수 있을 때 통함. AI에 다시 확인을 맡겨도 그 확인 결과는 사람이 원문에서 본 뒤에 씀. 옛 조문이나 폐지된 제도를 현행처럼 답할 수 있음. 실제로 있는 숫자라도 다른 지표의 값일 수 있음. “문제점을 찾아 주세요”라고만 하면 항상 무언가를 찾아냄. 2장 확인 사항과 단계별 확인 점검표는 이 장에서 뺌. 2장 끝.</aside>
     </section>
 
@@ -1883,7 +1991,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
         <li>프로젝트 이름을 누르면 그 안의 채팅 목록이 열림</li>
       </ul></div>
 </div>
-      <aside class="notes">20분. 예: 복무규정 파일을 소스에 넣고 “첨부 파일 안에서만 답해 주세요”를 지침에 적어 두면, 그 프로젝트의 어느 채팅에서 연가를 물어도 복무규정을 읽고 그 방식으로 답함. 참고자료는 무엇을 보고 답할지, 지침은 어떻게 답할지를 정함. 프로젝트는 현장에서 새로 만듦. 강사 시연용 프로젝트 세 개: 공문서 작성과 검토 , 국회공무원 복무규정 학습 , 방문자 데이터 분석과 근무일지 작성
+      <aside class="notes">20분. 예: 복무규정 파일을 소스에 넣고 “첨부 파일 안에서만 답해 주세요”를 지침에 적어 두면, 그 프로젝트의 어느 채팅에서 연가를 물어도 복무규정을 읽고 그 방식으로 답함. 참고자료는 무엇을 보고 답할지, 지침은 어떻게 답할지를 정함. 프로젝트는 현장에서 새로 만듦.</aside>
     </section>
 
     <section class="slide" data-sid="s55">
@@ -1912,7 +2020,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <tr><td>경조사휴가는 며칠인가요?</td><td class="em">제17조제1항</td><td>본문에는 일수가 없음. 일수를 지어내지 않고 파일에 없다고 답하는지 확인함</td></tr>
 </tbody>
 </table>
-      <aside class="notes">질문 네 개와 확인값은 나눠 준 본문 파일의 조문을 강사가 읽고 적은 것임. 넷째 질문은 본문 파일에 없는 내용을 물었을 때 첨부 파일 안에서만 답하라는 지침대로 일수를 지어내지 않는지 보는 질문임. 경조사휴가 일수는 별표 3에 있고 본문 파일에는 없음. 2026. 12. 7. 강사 계정에서 ‘신임실무자 복무’ 프로젝트를 만들고 본문 hwp 파일 하나만 소스에 넣어 네 질문을 한 번에 보냄. ChatGPT가 hwp 파일을 읽었고 네 답이 표의 확인값과 같았음. 넷째 질문에는 일수를 확인할 수 없고 별표 3이 필요하다고 답함. 이 시험에서는 지침 문장을 프로젝트 설정에 넣지 않고 질문 앞에 붙여 보냄. 시험에 쓴 지침에는 “자료에서 확인할 수 없으면 필요한 자료를 알려 주세요.” 문장이 들어 있었음. 이 문장을 뺀 두 문장 지침으로는 다시 시험하지 않았음. 왼쪽 소스 화면은 2026. 12. 8.에 hwpx 파일을 올려 다시 찍은 것임. 오른쪽 프로젝트 설정 화면은 예전에 찍은 다른 프로젝트의 화면임. 별표 3이 빠지면 일수를 확인할 자료가 없다는 답이 나오는지 강사 화면으로 보여 줌.프로젝트 이름 옆 … 메뉴에서 설정을 엶. 메모리 항목이 ‘프로젝트 전용’으로 되어 있는지도 함께 봄.</aside>
+      <aside class="notes">질문 네 개와 확인값은 나눠 준 본문 파일의 조문을 강사가 읽고 적은 것임. 넷째 질문은 본문 파일에 없는 내용을 물었을 때 첨부 파일 안에서만 답하라는 지침대로 일수를 지어내지 않는지 보는 질문임. 경조사휴가 일수는 별표 3에 있고 본문 파일에는 없음. 2026. 12. 7. 강사 계정에서 ‘신임실무자 복무’ 프로젝트를 만들고 본문 hwp 파일 하나만 소스에 넣어 네 질문을 한 번에 보냄. ChatGPT가 hwp 파일을 읽었고 네 답이 표의 확인값과 같았음. 넷째 질문에는 일수를 확인할 수 없고 별표 3이 필요하다고 답함. 이 시험에서는 지침 문장을 프로젝트 설정에 넣지 않고 질문 앞에 붙여 보냄. 시험에 쓴 지침에는 “자료에서 확인할 수 없으면 필요한 자료를 알려 주세요.” 문장이 들어 있었음. 이 문장을 뺀 두 문장 지침으로는 다시 시험하지 않았음.  왼쪽 소스 화면은 2026. 12. 8.에 hwpx 파일을 올려 다시 찍은 것임. 오른쪽 프로젝트 설정 화면은 예전에 찍은 다른 프로젝트의 화면임. 별표 3이 빠지면 일수를 확인할 자료가 없다는 답이 나오는지 강사 화면으로 보여 줌. 프로젝트 이름 옆 … 메뉴에서 설정을 엶. 메모리 항목이 ‘프로젝트 전용’으로 되어 있는지도 함께 봄.</aside>
     </section>
     <section class="slide" data-sid="s55-2">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="on">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">14:00~14:40</div></div>
@@ -1944,7 +2052,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 </tbody>
 </table>
       <div class="callout">결과물을 채팅으로만 고치면 이번 한 번만 나아짐. 지침을 고치면 다음 답부터 계속 나아짐</div>
-      <p class="src">출처: 박주이, 한양대 신흥기술영향평가세미나 5주차 44쪽. 요청문과 표는 강사가 씀</p>
+      <p class="src">요청문과 표는 강사가 씀</p>
       <aside class="notes">프로젝트를 여러 번 쓴 뒤에 하는 일임. 오늘 실습에서는 하지 않고 방법만 소개함. 세 요청문은 강사가 쓴 것이고 실제 실행 결과로 확인하지는 않았음. 1번 요청은 프로젝트가 같은 프로젝트의 다른 채팅을 참조할 수 있을 때 통함. 참조하지 못하면 반복 지시가 있었던 채팅 안에서 같은 요청을 보냄. ChatGPT가 제안한 지침을 그대로 넣지 않고 바뀐 줄을 읽은 뒤 넣음. 안내 칸의 문장은 5주차 44쪽 「결과물 수정과 장치 수정」에서 가져옴. 원문은 “결과물을 손으로 고치면 이번 한 번이고 규칙 · 스킬 · 입력을 고치면 다음부터 계속”임. 같은 쪽에 “같은 지적을 두 번 하게 되면 고칠 곳은 결과물이 아니라 그것을 만든 쪽”이라고 적혀 있음.</aside>
     </section>
 
@@ -1993,9 +2101,6 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <tr><td class="em">속기</td><td>국회회의록작성편람</td><td>“자구 정정을 신청하는 기한은 어디에 적혀 있나요?”<br>“금액과 외래어를 적는 기준을 찾아 예시와 함께 보여 주세요.”</td></tr>
 </tbody>
 </table>
-      <div class="grid-2 two-call">
-<div class="callout">국회사무처 유의사항 ①항: 비공개 업무자료와 민감 정보가 든 자료는 입력하지 않음. 내부 자료를 올려도 되는지 먼저 확인함</div>
-</div>
       <ul class="mini">
         <li>답에 나온 조문 번호와 수치는 원문을 열어 다시 확인함</li>
         <li>프로젝트 지침에 “첨부 파일 안에서만 답해 주세요. 결론 뒤에 근거 조문을 적어 주세요.”를 넣어 둠</li>
@@ -2033,7 +2138,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
         <li>메모에 없는 연도, 부상 정도, 보고자가 ‘확인 필요’로 적혔는지 확인함</li>
       </ul></div>
 </div>
-      <aside class="notes">양식과 메모는 실습용으로 지은 가상의 것임. 국회의 실제 보고서 양식이 아님. 2026. 12. 8. 강사 계정에서 새 프로젝트 ‘사건·사고 보고서’를 만들어 지침을 넣고 이 메모를 보냄. 아홉 항목이 순서대로 나왔고 연도, 관련자 성명, 부상 정도, 물적 피해, 향후 조치 계획, 보고자가 ‘확인 필요’로 적힘. 보고서 아래에 확인할 질문 여섯 개가 붙음. Instant 모드에서 한 번 시험함. 실제 사고 메모에는 이름과 연락처 같은 개인정보를 넣지 않음.</aside>
+      <aside class="notes">양식과 메모는 실습용으로 지은 가상의 것임. 국회의 실제 보고서 양식이 아님. 2026. 12. 8. 강사 계정에서 새 프로젝트 ‘사건·사고 보고서’를 만들어 지침을 넣고 이 메모를 보냄. 아홉 항목이 순서대로 나왔고 연도, 관련자 성명, 부상 정도, 물적 피해, 향후 조치 계획, 보고자가 ‘확인 필요’로 적힘. 보고서 아래에 확인할 질문 여섯 개가 붙음. Instant 모드에서 한 번 시험함.  실제 사고 메모에는 이름과 연락처 같은 개인정보를 넣지 않음.</aside>
     </section>
 
 
@@ -2091,7 +2196,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <tr><td class="em">4</td><td>실습이 끝나면 예약을 정리함</td><td>계속 받을 것만 남기고 나머지는 일시 중지하거나 삭제함</td></tr>
 </tbody>
 </table>
-<div class="callout"><b>메일로 받으려면 ChatGPT에 Gmail을 먼저 연결해야 함.</b> 연결하지 않으면 예약이 등록되지 않음. 받은 소식의 출처 링크는 직접 열어 확인함</div></div>
+<div class="callout"><b>메일로 받으려면 ChatGPT에 Gmail을 먼저 연결해야 함.</b> 연결하지 않으면 예약이 등록되지 않음.<br>받은 소식의 출처 링크는 직접 열어 확인함</div></div>
       <div class="col"><figure class="shot"><img src="img/sched_done2.png" alt="예약이 등록됐다는 ChatGPT의 답"><figcaption>관심 기업 소식 요청문대로 바꾼 예약 설정</figcaption></figure><figure class="shot"><img src="img/sched_list.png" alt="왼쪽 메뉴 예약 목록"><figcaption>왼쪽 메뉴 ‘예약’ 목록에 생긴 예약</figcaption></figure></div>
       </div>
             <aside class="notes">예약은 요청문에 시각과 주기를 적으면 만들어짐. 세 요청문은 강사가 쓴 예시임. 오른쪽 화면은 2026. 12. 7. 강사 계정에서 만든 예약의 내용을 관심 기업 소식 요청문으로 바꾼 뒤 찍은 것임. 화면의 단추 이름은 강의 전에 강의실 계정에서 다시 확인함. 관심 기업 소식은 뉴스 요약의 예시임. 종목을 사거나 팔라는 조언으로 쓰지 않음. 삼성전자 자리에 자기가 관심 있는 주제를 넣어도 됨. 괄호 안의 본인 메일 주소 자리에는 자기 메일 주소를 적음. 메일로 받으려면 ChatGPT에 Gmail 같은 메일 서비스를 먼저 연결해야 함. 2026. 12. 7. 강사 계정에서는 Gmail을 연결하기 전까지 예약이 등록되지 않았음. 연결하면 ChatGPT가 그 계정의 메일을 읽고 보낼 수 있으므로 기관 메일 계정은 연결하지 않음. 메일 연결 없이 실습하려면 메일로 보내 달라는 문장을 빼고 입력함. 예약한 작업은 PC를 꺼도 실행됨. 실습이 끝난 뒤 필요 없는 예약을 지우지 않으면 알림이 계속 옴. 출처: OpenAI 도움말 예약 작업 help.openai.com/en/articles/10291617 .</aside>
@@ -2193,7 +2298,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       </ul></div>
 <div class="col"><figure class="shot"><img src="img/r05_stat_hd.png" alt="실제 화면 · 2026. 12. 7. 실행"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 방문자현황_실습.xlsx 첨부</figcaption></figure></div>
 </div>
-      <aside class="notes"> 2026. 12. 7.에 방문자현황_실습.xlsx를 첨부해 집계, 차트, 보고서를 한 채팅에서 이어서 실행함. 행 수 120행, 합계 7,608명으로 원본과 같았음. 두 값이 다르면 파일 일부만 읽었거나 열을 잘못 읽은 것임. 그때는 다시 요청함.</aside>
+      <aside class="notes">  2026. 12. 7.에 방문자현황_실습.xlsx를 첨부해 집계, 차트, 보고서를 한 채팅에서 이어서 실행함. 행 수 120행, 합계 7,608명으로 원본과 같았음. 두 값이 다르면 파일 일부만 읽었거나 열을 잘못 읽은 것임. 그때는 다시 요청함.</aside>
     </section>
 
     <section class="slide" data-sid="s68">
@@ -2284,7 +2389,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 </div>
 <div class="col"><figure class="shot"><img src="img/r05_toc.png" alt="실제 화면 · 2026. 12. 7. 실행"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 꼭지마다 넣을 수치와 차트가 적힌 목차</figcaption></figure></div>
 </div>
-      <aside class="notes">목차를 먼저 받으면 본문을 다시 쓰게 하는 일이 줄어듦. 읽는 사람을 적으면 꼭지 구성이 그 사람에 맞게 나옴. 2026. 12. 7. 실행에서 ChatGPT는 제목을 「청사 방문자 현황 및 안내 업무 운영 브리프」로 붙이고 네 꼭지를 냄. 4번 꼭지 ‘안내 업무 운영 시사점’에는 안내 인력 배치 검토 방향이 들어 있었음. 인력 배치는 원본 수치만으로 판단할 수 없으므로 다음 요청에서 ‘확인할 점’으로 바꾸게 함. 월평균 1,268명은 7,608명을 여섯 달로 나눈 값이고, 증가율 18.3%는 1월 1,154명과 6월 1,365명으로 계산한 값임. 강사가 다시 계산해 같았음. 화면의 목차에는 가운뎃점이 들어 있음.</aside>
+      <aside class="notes">목차를 먼저 받으면 본문을 다시 쓰게 하는 일이 줄어듦. 읽는 사람을 적으면 꼭지 구성이 그 사람에 맞게 나옴. 2026. 12. 7. 실행에서 ChatGPT는 제목을 「청사 방문자 현황 및 안내 업무 운영 브리프」로 붙이고 네 꼭지를 냄. 4번 꼭지 ‘안내 업무 운영 시사점’에는 안내 인력 배치 검토 방향이 들어 있었음. 인력 배치는 원본 수치만으로 판단할 수 없으므로 다음 요청에서 ‘확인할 점’으로 바꾸게 함. 월평균 1,268명은 7,608명을 여섯 달로 나눈 값이고, 증가율 18.3%는 1월 1,154명과 6월 1,365명으로 계산한 값임. 강사가 다시 계산해 같았음. 화면의 목차에는 가운뎃점이 들어 있음. </aside>
     </section>
 
 
@@ -2302,7 +2407,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
         <figure class="shot"><img src="img/r05_brief_2_hd.png" alt="브리프 보고서 뒷부분"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 보고서 안의 꺾은선 그래프와 확인할 점</figcaption></figure>
       </div>
 
-      <aside class="notes">목차를 고친 내용과 본문 요청을 한 번에 보냄. 2026. 12. 7. 실행에서 보고서는 방문자 현황 개요, 요일별 시간대별 방문 특성, 월별 방문자 추이, 확인할 점의 네 꼭지로 나옴. 수치마다 방문현황 시트, 열 이름, 집계 기준이 괄호로 붙었고, 월별 꺾은선 그래프가 보고서 안에 들어감. 요일별 합계, 시간대별 합계, 상위 세 구간, 월별 값은 강사용 확인값과 같았음. 확인할 점에는 월별 자료가 20행씩이어서 월 전체 실적인지 확인이 필요하다는 문장이 들어감. 원인 해석을 넣지 말라고 적었으므로 인력 배치 판단은 빠졌음. 보고서 문장에 원본에 없는 해석이 들어갔는지는 교육생이 직접 읽고 확인하게 함. 보고서를 파일로 받으려면 “이 보고서를 Word 파일로 만들어 주세요”라고 이어서 요청함. 이 요청은 실행해 보지 않았음.</aside>
+      <aside class="notes">목차를 고친 내용과 본문 요청을 한 번에 보냄. 2026. 12. 7. 실행에서 보고서는 방문자 현황 개요, 요일별 시간대별 방문 특성, 월별 방문자 추이, 확인할 점의 네 꼭지로 나옴. 수치마다 방문현황 시트, 열 이름, 집계 기준이 괄호로 붙었고, 월별 꺾은선 그래프가 보고서 안에 들어감. 요일별 합계, 시간대별 합계, 상위 세 구간, 월별 값은 강사용 확인값과 같았음. 확인할 점에는 월별 자료가 20행씩이어서 월 전체 실적인지 확인이 필요하다는 문장이 들어감. 원인 해석을 넣지 말라고 적었으므로 인력 배치 판단은 빠졌음. 보고서 문장에 원본에 없는 해석이 들어갔는지는 교육생이 직접 읽고 확인하게 함. 보고서를 파일로 받으려면 “이 보고서를 Word 파일로 만들어 주세요”라고 이어서 요청함. 이 요청은 실행해 보지 않았음. </aside>
     </section>
     <section class="slide" data-sid="s74-2">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="on">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">14:40~15:20</div></div>
@@ -2314,11 +2419,10 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <tr><td class="em">Excel</td><td>홈 탭의 추가 기능을 누름 → ChatGPT를 검색해 추가함 → 리본의 ChatGPT를 눌러 로그인함</td><td>열어 둔 통합 문서 오른쪽 창</td><td>방문자 현황 시트의 요일별 합계 표를 새 시트에 만들게 함</td></tr>
 <tr><td class="em">PowerPoint</td><td>홈 탭의 추가 기능을 누름 → ChatGPT를 검색해 추가함 → 리본의 ChatGPT를 눌러 로그인함</td><td>열어 둔 발표 자료 오른쪽 창</td><td>분석 보고서를 붙여 주고 발표 자료 초안을 만들게 함</td></tr>
 <tr><td class="em">Chrome 확장</td><td>Chrome 웹 스토어에서 ChatGPT 확장을 설치함 → chatgpt.com 입력창에 @Chrome을 적음</td><td>chatgpt.com 채팅 창</td><td>Chrome에 열어 둔 페이지의 내용을 읽고 정리하게 함</td></tr>
-<tr><td class="em">ChatGPT 앱의 브라우저</td><td>Work 채팅을 엶 → 도구 모음에서 브라우저를 엶 → 사이트 사용을 승인함</td><td>ChatGPT 앱 안의 브라우저 창</td><td>공개 누리집 여러 곳을 열어 자료를 찾게 함</td></tr>
 </tbody>
 </table>
       <div class="callout link">Excel과 PowerPoint 추가 기능 설치: Microsoft Marketplace <a href="https://marketplace.microsoft.com/en-us/product/office/WA200010215" target="_blank" rel="noopener">https://marketplace.microsoft.com/en-us/product/office/WA200010215</a><br>ChatGPT 확장 프로그램 설치: Chrome 웹 스토어 <a href="https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg" target="_blank" rel="noopener">https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg</a></div>
-      <p class="src">출처: OpenAI 도움말 ChatGPT for Excel and Google Sheets, ChatGPT for PowerPoint, Using the built-in browser in the ChatGPT desktop app. 2026. 12. 7. 조회</p>
+      <p class="src">출처: OpenAI 도움말 ChatGPT for Excel and Google Sheets, ChatGPT for PowerPoint. 2026. 12. 7. 조회</p>
       <aside class="notes">강사 소개로만 다룸. 여는 순서와 한계는 OpenAI 도움말 20001063, 20001242, 20001277에 적힌 내용임. 맡기는 일의 예는 강사가 든 예시임. Excel과 Chrome의 실행 화면은 다음 두 장에 넣음. PowerPoint는 화면 없이 말로 설명함. Chrome 확장은 도움말 20001277에 설치와 @Chrome 사용만 적혀 있음. 화면의 Chrome 웹 스토어 주소는 도움말 20001277에 걸린 링크임. Microsoft Marketplace 주소는 도움말 20001063과 20001242에 걸린 링크이고 두 글의 주소가 같음. 스토어 화면에서 게시자가 OpenAI인지는 강사가 설치 전에 확인함.</aside>
     </section>
     <section class="slide" data-sid="s74-3">
@@ -2338,20 +2442,16 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
     </section>
     <section class="slide" data-sid="s74-4">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="on">5 엑셀 분석</span><span class="">6 스킬</span></div><div class="trk-time">14:40~15:20</div></div>
-      <h2>Chrome에서 <em>@Chrome</em>으로 ChatGPT에 맡긴 화면</h2>
-      <p class="lead">chatgpt.com 입력창에 @을 적고 Chrome을 고르면 <mark>열어 둔 탭을 읽고 움직이는 일</mark>을 맡길 수 있음</p>
-      <div class="top2">
-        <div class="col"><p class="colh">1. 입력창에 @을 적고 Chrome을 고름</p>
-        <figure class="shot"><img src="img/addin_chrome_menu.png" alt="chatgpt.com 입력창의 @ 목록"><figcaption>실제 화면 · 2026. 12. 7. 실행 · @ 목록의 Chrome</figcaption></figure></div>
-        <div class="col"><p class="colh">2. 요청을 보내면 Chrome 사용을 허용할지 물음</p>
-        <figure class="shot"><img src="img/addin_chrome_allow.png" alt="Chrome 사용 허용을 묻는 화면"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 허용을 묻는 창</figcaption></figure></div>
+      <h2>Chrome 확장으로 <em>자료 내려받기</em>와 보고서 작성<span class="kind k-demo">강사 시연</span></h2>
+      <p class="lead">API가 없는 누리집의 자료도 ChatGPT가 <mark>Chrome에서 직접 내려받아</mark> 보고서로 정리함</p>
+      <div class="shot-row">
+        <figure class="shot"><video src="img/chatgpt_chrome_demo.mp4" autoplay loop muted playsinline controls></video><figcaption>실제 화면 · 2026. 12. 13. 실행 · 약 6배속</figcaption></figure>
+        <div class="shot-side">
+          <ul class="mini"><li>API는 프로그램이 누리집 자료를 자동으로 받아 가는 창구임</li><li>인사혁신처 인사통계는 공공데이터포털에 API가 없어 게시물마다 파일을 직접 내려받아야 함</li><li>chatgpt.com 입력창에 @을 적고 Chrome을 고른 뒤 요청함</li><li>ChatGPT가 2021~2025년 엑셀 파일 다섯 개를 내려받아 한 쪽 보고서를 작성함</li><li>실제 작업 시간은 5분 34초임</li><li>오래 걸리는 작업은 퇴근 전에 요청하고 아침에 결과를 확인함</li></ul>
+        </div>
       </div>
-      <div class="bot2">
-        <div class="col"><p class="colh">3. 허용하면 누리집을 열어 찾고 결과를 알려 줌</p>
-        <figure class="shot"><img src="img/addin_chrome_result.png" alt="본회의 일정을 찾은 결과 화면"><figcaption>실제 화면 · 2026. 12. 7. 실행 · 본회의 일정을 찾은 결과</figcaption></figure></div>
-        <ul class="mini"><li>허용하면 ChatGPT가 열어 둔 탭을 읽고 탭 안에서 클릭과 입력을 함</li><li>업무 시스템이나 개인정보가 보이는 탭은 닫고 나서 허용함</li><li>이 실행은 Work 모드에서 요청했고 답이 나오기까지 8분 53초가 걸림</li><li>받은 일정이 맞는지는 국회 누리집에서 직접 확인해야 함</li></ul>
-      </div>
-      <aside class="notes">강사 소개로만 다룸. 강사 계정에서 2026. 12. 7.에 실행함. 요청 문장은 “국회 누리집을 열고 이번 주 본회의 일정을 찾아 알려 주세요”임. 허용을 묻는 창의 영어 문구는 ChatGPT가 열어 둔 탭을 읽고 탭 안에서 동작할 수 있다는 뜻임. 처음 실행에서는 거부를 눌렀음. 같은 날 다시 실행해 허용을 누름. Chat 모드에서는 ChatGPT가 브라우저를 Work 모드로 바꾸라고만 답했고, Work 모드에서 같은 요청을 보내자 Chrome에서 국회 누리집을 열어 찾음. 국회 누리집이 처음에 응답하지 않아 다시 열었다는 중간 안내가 나왔고 8분 53초 만에 답이 나옴. 답은 이번 주 본회의가 12월 9일(수) 오후 2시 제439회 국회(정기회) 제15차 본회의 한 건이라는 내용임. 이 일정이 맞는지는 국회 누리집에서 따로 확인하지 않았음. 결과 @ 목록에 Chrome이 보이려면 Chrome 웹 스토어에서 ChatGPT 확장을 먼저 설치해야 함.</aside>
+      <p class="src">출처: 인사혁신처 누리집 정기인사통계 게시판 · 공공데이터포털. 2026. 12. 13. 조회</p>
+      <aside class="notes">강사 소개로만 다룸. 강사 계정의 Chrome에서 2026. 12. 13.에 Work 모드로 실행함. 요청 문장: “인사혁신처 누리집 정기인사통계 게시판에서 2021년부터 2025년까지 ‘현원_직종별 직급별’ 엑셀 파일 다섯 개를 내려받아 주세요. 연도별 전체 현원을 표로 정리하고 한 쪽 보고서로 써 주세요. 정오표가 있으면 반영 여부를 적어 주세요.” 같은 요청을 두 번 실행함. 첫 실행은 2분 37초, 영상에 담은 둘째 실행은 5분 34초가 걸림. 첫 실행에서는 Chrome 사용을 허용할지 묻는 창이 나왔고 둘째 실행에서는 나오지 않음. 영상은 요청을 보낸 직후부터 시작함. 요청문 입력과 전송은 Claude가 Chrome에서 대신 했고 그 구간은 영상에서 뺌. 화면 위쪽의 Chrome 알림 줄은 잘라 냄. 게시판은 전체 165건, 목록 17쪽이며 다섯 파일은 목록 2쪽, 3쪽, 5쪽, 7쪽, 9쪽에 있음. 내려받은 파일은 Chrome 다운로드 폴더에 저장됨. 보고서의 전체 현원은 2021년 756,519명, 2022년 765,090명, 2023년 768,067명, 2024년 763,464명, 2025년 764,336명이며 다섯 엑셀 파일의 ‘직종별 현원’ 시트 합계와 일치함을 확인함. 정오표 내용은 원문과 대조하지 않았음. API가 없다는 판단은 공공데이터포털 검색 결과에 근거함. 포털에 인사혁신처가 등록한 Open API는 공공취업정보 조회 1건이고 인사통계는 파일로만 등록돼 있음. 인사혁신처가 따로 운영하는 API가 있는지는 확인하지 않았음. 밤새 맡기는 실행은 시험하지 않았음. Chrome 확장은 사용자의 Chrome에서 동작하므로 컴퓨터와 Chrome을 켜 두어야 한다는 것은 강사의 추론임. @ 목록에 Chrome이 보이려면 Chrome 웹 스토어에서 ChatGPT 확장을 먼저 설치해야 함. 결과  게시판 주소: https://www.mpm.go.kr/mpm/lawStat/infoStatistics/hrStatistics/statisticsAnnual/</aside>
     </section>
 
     <section class="slide divider" data-sid="s76">
@@ -2373,7 +2473,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
         <div class="step"><b>4</b>새 Work 대화에서 입력창에 @를 입력해 등록한 스킬을 고름</div>
       </div>
 <div class="prompt">
-        <div class="ph"><span class="pchip">프롬프트</span><span class="phint">Work 모드 입력창에 입력</span></div>
+        <div class="ph"><span class="pchip">프롬프트</span><span class="phint" style="color:#d92d20;font-weight:800">Work 모드 입력창에 입력</span></div>
         <p>https://github.com/chrisryugj/kordoc.git 이거 클론해서 내 스킬에 등록해줘. 등록한 스킬은 관련 요청을 받을 때마다 항상 적용해 주세요.</p>
         <span class="send">↑</span>
       </div>
@@ -2389,7 +2489,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 </tbody>
 </table>
       <p class="src">2026. 12. 8. 강사 계정의 Work 모드에서 세 주소를 각각 보내 확인. 목록에 바로 보이지 않으면 스킬 화면을 새로 고침</p>
-      <aside class="notes">2026. 12. 8. 강사 계정의 Work 모드에서 세 저장소 주소에 “이거 클론해서 내 스킬에 등록해줘”를 붙여 각각 보냄. 모델 표시는 GPT-6.2 Sol, Medium이었음. 법령: 1분 22초 뒤 저장소 안의 korean-law 스킬을 내 스킬에 등록했다고 답했고 스킬 화면 ‘설치됨’에 korean law가 생김. 이 스킬은 계정에 이미 연결돼 있던 한국 법령 MCP를 사용한다고 답함. MCP 연결이 없는 계정에서 이 문장만으로 법령 조회까지 되는지는 확인하지 못함. kordoc: 34초 뒤 이미 등록돼 있고 저장소 내용과 같아 그대로 쓰면 된다고 답함. 교정교열: 25초 뒤 이미 등록돼 있고 저장소 내용과 같다고 답함. kordoc과 교정교열은 시험 전에 이미 등록돼 있었으므로 이번 시험으로 새 등록을 본 것은 법령 하나임. 표의 ‘부르는 말’은 ChatGPT가 답에서 안내한 문장임. 이 문장으로 실제 작업을 시켜 보지는 않았음. 수강생 계정에서 Work 모드와 스킬 등록이 되는지는 확인하지 못함. 프롬프트의 둘째 문장 “등록한 스킬은 관련 요청을 받을 때마다 항상 적용해 주세요”는 시험 뒤에 넣은 것임. 이 문장을 넣으면 스킬이 @ 없이도 늘 적용되는지는 시험하지 않았음.</aside>
+      <aside class="notes">2026. 12. 8. 강사 계정의 Work 모드에서 세 저장소 주소에 “이거 클론해서 내 스킬에 등록해줘”를 붙여 각각 보냄. 모델 표시는 GPT-6.2 Sol, Medium이었음. 법령: 1분 22초 뒤 저장소 안의 korean-law 스킬을 내 스킬에 등록했다고 답했고 스킬 화면 ‘설치됨’에 korean law가 생김. 이 스킬은 계정에 이미 연결돼 있던 한국 법령 MCP를 사용한다고 답함. MCP 연결이 없는 계정에서 이 문장만으로 법령 조회까지 되는지는 확인하지 못함.  kordoc: 34초 뒤 이미 등록돼 있고 저장소 내용과 같아 그대로 쓰면 된다고 답함.  교정교열: 25초 뒤 이미 등록돼 있고 저장소 내용과 같다고 답함.  kordoc과 교정교열은 시험 전에 이미 등록돼 있었으므로 이번 시험으로 새 등록을 본 것은 법령 하나임. 표의 ‘부르는 말’은 ChatGPT가 답에서 안내한 문장임. 이 문장으로 실제 작업을 시켜 보지는 않았음. 수강생 계정에서 Work 모드와 스킬 등록이 되는지는 확인하지 못함. 프롬프트의 둘째 문장 “등록한 스킬은 관련 요청을 받을 때마다 항상 적용해 주세요”는 시험 뒤에 넣은 것임. 이 문장을 넣으면 스킬이 @ 없이도 늘 적용되는지는 시험하지 않았음.</aside>
     </section>
     <section class="slide" data-sid="s76-2">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:20~15:35</div></div>
@@ -2428,7 +2528,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
     </section>
     <section class="slide" data-sid="s76-3">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:20~15:35</div></div>
-      <h2>교정교열 스킬과 <em>법령 MCP</em> 써 보기<span class="kind k-lab">실습</span></h2>
+      <h2><em>교정교열 스킬</em>과 <em>법령 MCP</em> 써 보기<span class="kind k-lab">실습</span></h2>
       <p class="lead">Work 모드에서 스킬과 MCP를 각각 한 번씩 불러 쓰고, <mark>결과를 원문과 대조</mark>함</p>
       <div class="grid-2">
 <div class="col"><p class="colh">실습 1 · 교정교열 스킬</p>
@@ -2454,7 +2554,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
         <li>시행일이 현행 법령과 같은지 확인함</li>
       </ul></div>
 </div>
-      <aside class="notes">2026. 12. 7. 강사 계정의 Chat 모드에서 두 프롬프트를 실행함. 실습 1 답은 교정 전 원문, 교정교열표 3건, 반영본, 요약, 저자 확인 사항 순서로 나옴. 실습 2 5초 만에 답이 나옴. 조문은 ‘제56조(성실 의무) 모든 공무원은 법령을 준수하며 성실히 직무를 수행하여야 한다.’ 답에 적힌 공포일 2026년 6월 2일과 시행일 2026년 12월 3일은 law.go.kr과 대조하지 않음. MCP 이름 ‘한국 법령’은 강사가 등록할 때 붙인 이름임. 실습은 Work 모드에서 함. 화면 그림 두 장은 Chat 모드에서 찍은 것이고 Work 모드에서 두 프롬프트를 다시 실행해 보지는 않았음.</aside>
+      <aside class="notes">2026. 12. 7. 강사 계정의 Chat 모드에서 두 프롬프트를 실행함. 실습 1  답은 교정 전 원문, 교정교열표 3건, 반영본, 요약, 저자 확인 사항 순서로 나옴. 실습 2  5초 만에 답이 나옴. 조문은 ‘제56조(성실 의무) 모든 공무원은 법령을 준수하며 성실히 직무를 수행하여야 한다.’ 답에 적힌 공포일 2026년 6월 2일과 시행일 2026년 12월 3일은 law.go.kr과 대조하지 않음. MCP 이름 ‘한국 법령’은 강사가 등록할 때 붙인 이름임. 실습은 Work 모드에서 함. 화면 그림 두 장은 Chat 모드에서 찍은 것이고 Work 모드에서 두 프롬프트를 다시 실행해 보지는 않았음.</aside>
     </section>
     <section class="slide" data-sid="s76-5">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:20~15:35</div></div>
@@ -2487,7 +2587,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
       </ul></div>
 </div>
       <p class="src">양식: 국회도서관 열람봉사과 업무편람의 「주요 사건·사고 보고서 서식」을 hwpx 파일로 옮긴 것. kordoc 주소 <a class="url" href="https://github.com/chrisryugj/kordoc" target="_blank" rel="noopener">https://github.com/chrisryugj/kordoc</a></p>
-      <aside class="notes">사서 직렬 자료를 예시로 씀. 양식은 국회사무처 담당자에게 받은 업무편람에 실린 빈 서식의 칸 이름과 표 구성을 강사가 hwpx 파일로 다시 만든 것임. 원본 서식과 글꼴, 칸 높이가 다를 수 있음. 메모는 가상의 것임. 2026. 12. 8. 강사 계정의 Work 모드에서 이 양식과 메모로 시험함. 모델 표시는 GPT-6.2 Sol, Medium이었음. ChatGPT가 npx kordoc을 직접 실행했고 1분 21초 뒤 hwpx 파일을 돌려줌. 여섯 칸이 채워졌고 인적사항 다섯 칸과 직원 칸은 비어 있다고 답함. 파일을 다시 읽게 해 칸별 내용이 메모와 같은지 확인함. 받은 파일을 한글에서 열어 보지는 않았음. 시험할 때 요청문에는 “kordoc으로 채워 주세요”라고만 적었음. kordoc 주소와 “현재 환경에서 설치하고 실행해 주세요”를 넣은 지금 요청문으로는 시험하지 않았음. 같은 날 일반 채팅(Chat, Instant)에 kordoc의 공문서 스킬 gongmunseo를 올려 시험했을 때는 스킬을 찾지 못한다고 답했고 hwpx 대신 docx 파일을 줌. Work 모드가 수강생 계정에서 열리는지는 확인하지 못함.</aside>
+      <aside class="notes">사서 직렬 자료를 예시로 씀. 양식은 국회사무처 담당자에게 받은 업무편람에 실린 빈 서식의 칸 이름과 표 구성을 강사가 hwpx 파일로 다시 만든 것임. 원본 서식과 글꼴, 칸 높이가 다를 수 있음. 메모는 가상의 것임. 2026. 12. 8. 강사 계정의 Work 모드에서 이 양식과 메모로 시험함. 모델 표시는 GPT-6.2 Sol, Medium이었음. ChatGPT가 npx kordoc을 직접 실행했고 1분 21초 뒤 hwpx 파일을 돌려줌. 여섯 칸이 채워졌고 인적사항 다섯 칸과 직원 칸은 비어 있다고 답함. 파일을 다시 읽게 해 칸별 내용이 메모와 같은지 확인함. 받은 파일을 한글에서 열어 보지는 않았음. 시험할 때 요청문에는 “kordoc으로 채워 주세요”라고만 적었음. kordoc 주소와 “현재 환경에서 설치하고 실행해 주세요”를 넣은 지금 요청문으로는 시험하지 않았음.  같은 날 일반 채팅(Chat, Instant)에 kordoc의 공문서 스킬 gongmunseo를 올려 시험했을 때는 스킬을 찾지 못한다고 답했고 hwpx 대신 docx 파일을 줌.  Work 모드가 수강생 계정에서 열리는지는 확인하지 못함.</aside>
     </section>
 
 
@@ -2559,40 +2659,13 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 <figure class="shot"><img src="img/fig_docfigure.png" alt="doc-figure 스킬이 만든 프로세스 삽도"><figcaption>실제 결과 · doc-figure의 프로세스 템플릿, 공공 네이비 프리셋</figcaption></figure>
 </div>
 </div>
+      <div class="prompt p2">
+        <div class="ph"><span class="pchip">프롬프트</span><span class="phint">등록한 스킬로 위 삽도 만들기</span></div>
+        <p>doc-figure 스킬로 프로세스 삽도를 만들어 주세요. 프리셋은 공공 네이비입니다. 제목은 ‘2027년 국회 방문자 안내 개선 계획’, 부제는 ‘추진 절차’입니다. 단계는 ① 현황 조사: 1~2월, 방문자 동선과 문의 유형 집계 ② 안내문 정비: 3~4월, 출입 절차 안내문과 표지판 문구 통일 ③ 시범 운영: 5~6월, 본관 출입구 한 곳에서 시범 적용 ④ 평가와 확대: 7월부터, 만족도 조사 뒤 전체 출입구로 확대입니다.</p>
+        <span class="send">↑</span>
+      </div>
       <p class="src">저장소 <a class="url" href="https://github.com/parkjui92/doc-figure" target="_blank" rel="noopener">https://github.com/parkjui92/doc-figure</a> · 2026. 12. 8. 확인. 강사 계정의 ChatGPT Work에서 원본은 안전성 검사에 걸렸고, 일부 기능을 뺀 판으로 등록됨. 오른쪽 그림은 Claude Code의 doc-figure로 만든 것임</p>
-      <aside class="notes">2026. 12. 8. 강사 계정 ChatGPT Work 모드(GPT-6.2 Sol, Medium)에서 확인. 왼쪽: 가상의 보고서 추진 절차 네 단계를 주고 도식 프롬프트를 먼저 쓰게 한 뒤 그 프롬프트로 그림을 만들게 함. 36초 뒤 PNG가 나왔고 글꼴은 Noto Sans CJK KR을 썼다고 답함. 한글은 깨지지 않았음. 이어 스타일을 스킬로 저장해 달라고 하자 1분 9초 뒤 ‘보고서 도식’ 스킬을 등록했다고 답함. 저장한 스킬로 다른 내용의 도식을 다시 만들어 보지는 않았음. 오른쪽: 같은 Work 모드에 “https://github.com/parkjui92/doc-figure.git 이거 클론해서 내 스킬에 등록해줘”를 보냄. 1분 33초 뒤 저장소는 복제했지만 ChatGPT의 안전성 검사에서 저장이 거부되어 내 스킬에 등록되지 않았다고 답함. 문제가 된 파일과 사유는 표시되지 않았다고 함. PNG 렌더링은 실행할 수 있는 Chrome이 없어 확인하지 못했다고도 답함. 그 뒤 강사가 ChatGPT에 다시 요청해 고친 판으로 내 스킬에 등록함. ChatGPT의 답에 따르면 외부 API 호출과 키 읽기, Chrome 샌드박스를 끄는 옵션, 임의 HTML 삽입 기능을 뺐고 템플릿과 색상·글꼴 프리셋은 유지함. 예시 60개의 HTML 생성은 확인했고, 실행할 수 있는 Chrome이 없어 PNG 렌더링은 확인하지 못했다고 답함. 등록한 스킬로 ChatGPT에서 삽도를 만들어 보지는 않았음. 오른쪽 그림은 Claude Code에 등록돼 있는 doc-figure 스킬로 같은 내용을 넣어 만든 것임. 템플릿은 flow-process, 프리셋은 gov-navy.</aside>
-    </section>
-    <section class="slide" data-sid="s76-4">
-      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:55~16:30</div></div>
-      <h2>내 업무 스킬 <em>구상하고 만들기</em><span class="kind k-lab">실습</span></h2>
-      <p class="lead">자주 반복하는 내 업무 하나를 골라 <mark>다섯 가지</mark>를 먼저 적고, ‘채팅으로 만들기’로 스킬을 만듦</p>
-      <div class="grid-2">
-<div class="col"><p class="colh">먼저 적을 다섯 가지</p>
-<table class="tight">
-<thead><tr><th style="width:28%">정할 것</th><th>예: 근무일지</th></tr></thead>
-<tbody>
-<tr><td class="em">입력 자료</td><td>근무 메모</td></tr>
-<tr><td class="em">작성 순서</td><td>일시, 업무, 확인 사항, 후속 조치</td></tr>
-<tr><td class="em">출력 양식</td><td>네 행짜리 표</td></tr>
-<tr><td class="em">검수 기준</td><td>메모에 없는 사실과 수치가 없을 것</td></tr>
-<tr><td class="em">승인 시점</td><td>초안을 본 뒤 ‘확인’이라고 답하면 최종본 작성</td></tr>
-</tbody>
-</table>
-<p class="colh">만드는 순서</p>
-<div class="flow col">
-        <div class="step"><b>1</b>자주 반복하는 내 업무 하나를 고름</div>
-        <div class="step"><b>2</b>입력 자료, 작성 순서, 출력 양식, 검수 기준, 승인 시점을 적음</div>
-        <div class="step"><b>3</b>스킬 화면의 ‘추가’에서 ‘채팅으로 만들기’를 누르고 적은 내용을 설명함</div>
-        <div class="step"><b>4</b>새 Work 대화에서 @로 만든 스킬을 불러 시험함. 공개 자료와 가상 자료만 넣음</div>
-      </div></div>
-<div class="col ex-col"><p class="colh">다양한 스킬 예시들</p>
-<div class="ex-cards">
-<a class="ex-card" href="https://github.com/NomaDamas/k-skill" target="_blank" rel="noopener"><img src="img/ex_kskill.png" alt="K-Skill 저장소 화면"><div><b>K-Skill</b><span>한국인을 위한 스킬 모음집</span><span class="url">https://github.com/NomaDamas/k-skill</span></div></a>
-<a class="ex-card" href="https://skillsmp.com/" target="_blank" rel="noopener"><img src="img/ex_skillsmp.png" alt="스킬 마켓플레이스 화면"><div><b>스킬 마켓플레이스</b><span>공개된 스킬을 찾아보는 누리집</span><span class="url">https://skillsmp.com/</span></div></a>
-<a class="ex-card" href="https://hollobit.github.io/PAX/" target="_blank" rel="noopener"><img src="img/ex_pax.png" alt="모두의 공공AX 사례 아카이브 화면"><div><b>모두의 공공AX 사례 아카이브</b><span>공공기관의 AI 전환 사례를 모아 둔 누리집</span><span class="url">https://hollobit.github.io/PAX/</span></div></a>
-</div></div>
-</div>
-      <aside class="notes">35분. 다섯 가지를 종이에 먼저 적게 함. 자세한 순서는 뒤의 ‘채팅으로 스킬 만들기와 시험 사례’ 장에서 이어서 다룸. 스킬 메뉴가 없는 계정은 같은 내용을 프로젝트 지침에 넣어 실습함. 모두의 공공AX 사례 아카이브는 오픈채팅과 Threads에 공유된 공공기관 사례를 모은 곳이고 스킬 모음은 아님. 2026. 12. 8. 첫 화면만 확인함. 세 누리집 그림은 2026. 12. 8.에 찍은 첫 화면임. 참고 주소는 강사가 고른 곳이며 다른 사람의 스킬이 어떻게 적혀 있는지 살펴보는 용도로 안내함. 강사의 ‘규정 근거 회신문 작성’ 스킬 draft regulation reply 실습은 이 장에서 뺌. 스킬 파일은 실습 폴더 ‘스킬_draft-regulation-reply’에 남아 있음. 2026. 12. 8. 강사 계정에서 @로 고른 뒤 hwpx 두 파일을 첨부해 시험했고 확인값은 5일, 20일과 둘 이상 25일, 확인 필요였음.</aside>
+      <aside class="notes">2026. 12. 8. 강사 계정 ChatGPT Work 모드(GPT-6.2 Sol, Medium)에서 확인. 왼쪽: 가상의 보고서 추진 절차 네 단계를 주고 도식 프롬프트를 먼저 쓰게 한 뒤 그 프롬프트로 그림을 만들게 함. 36초 뒤 PNG가 나왔고 글꼴은 Noto Sans CJK KR을 썼다고 답함. 한글은 깨지지 않았음. 이어 스타일을 스킬로 저장해 달라고 하자 1분 9초 뒤 ‘보고서 도식’ 스킬을 등록했다고 답함. 저장한 스킬로 다른 내용의 도식을 다시 만들어 보지는 않았음.  오른쪽: 같은 Work 모드에 “https://github.com/parkjui92/doc-figure.git 이거 클론해서 내 스킬에 등록해줘”를 보냄. 1분 33초 뒤 저장소는 복제했지만 ChatGPT의 안전성 검사에서 저장이 거부되어 내 스킬에 등록되지 않았다고 답함. 문제가 된 파일과 사유는 표시되지 않았다고 함. PNG 렌더링은 실행할 수 있는 Chrome이 없어 확인하지 못했다고도 답함.  그 뒤 강사가 ChatGPT에 다시 요청해 고친 판으로 내 스킬에 등록함. ChatGPT의 답에 따르면 외부 API 호출과 키 읽기, Chrome 샌드박스를 끄는 옵션, 임의 HTML 삽입 기능을 뺐고 템플릿과 색상·글꼴 프리셋은 유지함. 예시 60개의 HTML 생성은 확인했고, 실행할 수 있는 Chrome이 없어 PNG 렌더링은 확인하지 못했다고 답함. 등록한 스킬로 ChatGPT에서 삽도를 만들어 보지는 않았음. 오른쪽 그림은 Claude Code에 등록돼 있는 doc-figure 스킬로 같은 내용을 넣어 만든 것임. 템플릿은 flow-process, 프리셋은 gov-navy. 그림 아래 프롬프트는 그림에 들어간 제목, 부제, 네 단계의 글자를 그대로 옮겨 강사가 쓴 것임. 이 프롬프트를 ChatGPT에서 실행해 같은 그림이 나오는지는 확인하지 않았음.</aside>
     </section>
 
 
@@ -2663,6 +2736,126 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 </div>
       <aside class="notes">시험은 스킬이 내가 적은 규칙대로 움직이는지 확인하는 일임. 세 가지 가운데 하나를 골라 시험함. 한 번에 한 줄만 고치고 다시 시험해야 어느 문장이 효과가 있었는지 알 수 있음. ‘규칙을 어긴 답의 예’는 강사가 적은 예시이고 실제로 나온 답은 아님.</aside>
     </section>
+    <section class="slide" data-sid="s76-4">
+      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:55~16:30</div></div>
+      <h2>내 업무 스킬 <em>구상하고 만들기</em><span class="kind k-lab">실습</span></h2>
+      <p class="lead">자주 반복하는 내 업무 하나를 골라 <mark>다섯 가지</mark>를 먼저 적고, ‘채팅으로 만들기’로 스킬을 만듦</p>
+      <div class="grid-2">
+<div class="col"><p class="colh">먼저 적을 다섯 가지</p>
+<table class="tight">
+<thead><tr><th style="width:28%">정할 것</th><th>예: 근무일지</th></tr></thead>
+<tbody>
+<tr><td class="em">입력 자료</td><td>근무 메모</td></tr>
+<tr><td class="em">작성 순서</td><td>일시, 업무, 확인 사항, 후속 조치</td></tr>
+<tr><td class="em">출력 양식</td><td>네 행짜리 표</td></tr>
+<tr><td class="em">검수 기준</td><td>메모에 없는 사실과 수치가 없을 것</td></tr>
+<tr><td class="em">승인 시점</td><td>초안을 본 뒤 ‘확인’이라고 답하면 최종본 작성</td></tr>
+</tbody>
+</table>
+<p class="colh">만드는 순서</p>
+<div class="flow col">
+        <div class="step"><b>1</b>자주 반복하는 내 업무 하나를 고름</div>
+        <div class="step"><b>2</b>입력 자료, 작성 순서, 출력 양식, 검수 기준, 승인 시점을 적음</div>
+        <div class="step"><b>3</b>스킬 화면의 ‘추가’에서 ‘채팅으로 만들기’를 누르고 적은 내용을 설명함</div>
+        <div class="step"><b>4</b>새 Work 대화에서 @로 만든 스킬을 불러 시험함. 공개 자료와 가상 자료만 넣음</div>
+      </div></div>
+<div class="col ex-col"><p class="colh">다양한 스킬 예시들</p>
+<div class="ex-cards">
+<a class="ex-card" href="https://github.com/NomaDamas/k-skill" target="_blank" rel="noopener"><img src="img/ex_kskill.png" alt="K-Skill 저장소 화면"><div><b>K-Skill</b><span>한국인을 위한 스킬 모음집</span><span class="url">https://github.com/NomaDamas/k-skill</span></div></a>
+<a class="ex-card" href="https://skillsmp.com/" target="_blank" rel="noopener"><img src="img/ex_skillsmp.png" alt="스킬 마켓플레이스 화면"><div><b>스킬 마켓플레이스</b><span>공개된 스킬을 찾아보는 누리집</span><span class="url">https://skillsmp.com/</span></div></a>
+<a class="ex-card" href="https://hollobit.github.io/PAX/" target="_blank" rel="noopener"><img src="img/ex_pax.png" alt="모두의 공공AX 사례 아카이브 화면"><div><b>모두의 공공AX 사례 아카이브</b><span>공공기관의 AI 전환 사례를 모아 둔 누리집</span><span class="url">https://hollobit.github.io/PAX/</span></div></a>
+</div></div>
+</div>
+      <div class="prompt p2">
+        <div class="ph"><span class="pchip">프롬프트</span><span class="phint">‘채팅으로 만들기’에 입력 · ChatGPT의 질문에 답하며 스킬 만들기</span></div>
+        <p>제 업무에 쓸 스킬을 만들고 싶습니다. 입력 자료, 작성 순서, 출력 양식, 검수 기준, 승인 시점을 한 번에 하나씩 저에게 질문해 주세요. 제 답이 모호하면 예시를 들어 다시 물어 주세요. 다섯 가지 답을 모두 받으면 표로 정리해 보여 주고, 제가 ‘확인’이라고 답하면 스킬로 만들어 주세요.</p>
+        <span class="send">↑</span>
+      </div>
+      <aside class="notes">프롬프트는 강사가 쓴 문장이며 ChatGPT에서 실행해 보지 않았음. 35분. 다섯 가지를 종이에 먼저 적게 함. 자세한 순서는 뒤의 ‘채팅으로 스킬 만들기와 시험 사례’ 장에서 이어서 다룸. 스킬 메뉴가 없는 계정은 같은 내용을 프로젝트 지침에 넣어 실습함. 모두의 공공AX 사례 아카이브는 오픈채팅과 Threads에 공유된 공공기관 사례를 모은 곳이고 스킬 모음은 아님. 2026. 12. 8. 첫 화면만 확인함. 세 누리집 그림은 2026. 12. 8.에 찍은 첫 화면임. 참고 주소는 강사가 고른 곳이며 다른 사람의 스킬이 어떻게 적혀 있는지 살펴보는 용도로 안내함. 강사의 ‘규정 근거 회신문 작성’ 스킬 draft regulation reply 실습은 이 장에서 뺌. 스킬 파일은 실습 폴더 ‘스킬_draft-regulation-reply’에 남아 있음. 2026. 12. 8. 강사 계정에서 @로 고른 뒤 hwpx 두 파일을 첨부해 시험했고 확인값은 5일, 20일과 둘 이상 25일, 확인 필요였음. </aside>
+    </section>
+    <section class="slide" data-sid="s76-7">
+      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:55~16:30</div></div>
+      <h2>에이전트 만들기: <em>회식 장소 담당</em>과 <em>출처 확인 담당</em><span class="kind k-lab">실습</span></h2>
+      <p class="lead">에이전트는 지시를 한 번 받으면 <mark>여러 단계의 일을 스스로 이어서</mark> 처리함</p>
+      <div class="grid-2 ag-grid">
+<div class="col"><p class="colh">생활 예시 · 회식 장소 담당</p>
+<div class="ag">
+<div class="ag-say"><span class="who">사용자</span>“다음 주 목요일 회식 장소 잡아 줘”</div>
+<ol class="ag-steps">
+<li class="q"><span class="n">1</span><span class="t">인원, 1인당 예산, 못 먹는 음식, 지역을 되물음</span><span class="tag">질문</span></li>
+<li class="w"><span class="n">2</span><span class="t">조건에 맞는 식당을 웹에서 검색함</span><span class="tag">웹 검색</span></li>
+<li class="c"><span class="n">3</span><span class="t">식당별 가격, 단체석, 이동 거리를 확인함</span><span class="tag">확인</span></li>
+<li class="d"><span class="n">4</span><span class="t">세 곳을 골라 비교표를 작성함</span><span class="tag">작성</span></li>
+<li class="d"><span class="n">5</span><span class="t">팀에 보낼 공지 문구를 작성함</span><span class="tag">작성</span></li>
+<li class="stop"><span class="n">■</span><span class="t">예약과 결제는 하지 않고 매장에 확인할 사항을 알려 줌</span><span class="tag">금지 사항</span></li>
+</ol>
+<div class="ag-say end"><span class="who">사용자</span>비교표의 출처 주소를 열어 확인하고 직접 예약함</div>
+</div>
+<div class="prompt">
+<div class="ph"><span class="pchip">프롬프트</span><span class="phint">‘에이전트에게 무엇을 시킬까요?’ 입력란에 입력</span></div>
+<p>회식 장소 담당 에이전트를 만들어 주세요. 요청을 받으면 인원, 1인당 예산, 못 먹는 음식을 먼저 물어 주세요. 웹에서 조건에 맞는 식당을 찾아 세 곳을 표로 비교하고 식당마다 출처 주소를 붙여 주세요. 확인하지 못한 가격은 ‘확인 필요’라고 적어 주세요. 마지막에 팀 공지 문구를 써 주세요. 예약과 결제는 하지 마세요.</p>
+<span class="send">↑</span>
+</div></div>
+<div class="col"><p class="colh">업무 예시 · 출처 확인 담당</p>
+<div class="ag">
+<div class="ag-say"><span class="who">사용자</span>“아래 초안의 출처를 확인해 줘”와 초안 본문</div>
+<ol class="ag-steps">
+<li class="q"><span class="n">1</span><span class="t">초안에서 수치, 날짜, 출처가 적힌 문장을 고름</span><span class="tag">선별</span></li>
+<li class="w"><span class="n">2</span><span class="t">문장마다 출처를 웹에서 열어 봄</span><span class="tag">웹 검색</span></li>
+<li class="c"><span class="n">3</span><span class="t">원문의 수치와 초안의 수치를 대조함</span><span class="tag">대조</span></li>
+<li class="d"><span class="n">4</span><span class="t">일치, 불일치, 확인 불가로 판정함</span><span class="tag">판정</span></li>
+<li class="d"><span class="n">5</span><span class="t">확인한 주소를 붙여 판정표를 작성함</span><span class="tag">작성</span></li>
+<li class="stop"><span class="n">■</span><span class="t">초안의 문장은 고치지 않음</span><span class="tag">금지 사항</span></li>
+</ol>
+<div class="ag-say end"><span class="who">사용자</span>불일치와 확인 불가로 판정된 문장을 원문에서 다시 확인함</div>
+</div>
+<div class="prompt">
+<div class="ph"><span class="pchip">프롬프트</span><span class="phint">‘에이전트에게 무엇을 시킬까요?’ 입력란에 입력</span></div>
+<p>출처 확인 담당 에이전트를 만들어 주세요. 초안을 받으면 수치, 날짜, 출처가 적힌 문장을 골라 주세요. 문장마다 출처를 웹에서 열어 원문과 대조하고 일치, 불일치, 확인 불가로 판정해 표로 보여 주세요. 판정마다 확인한 주소와 원문 문장을 붙여 주세요. 원문을 열지 못하면 ‘확인 불가’라고 적어 주세요. 초안은 고치지 마세요.</p>
+<span class="send">↑</span>
+</div></div>
+</div>
+      <p class="ag-note"><b>만드는 순서</b> 사이드바 ‘에이전트’에서 ‘에이전트 만들기’를 누름 → 프롬프트를 보냄 → ChatGPT가 보여 준 구성안에 “이 구성으로 만들어 주세요”라고 답함 → ‘미리보기’에서 시험함 → ‘만들기’를 누름</p>
+      <p class="ag-note"><b>확인 사항</b> <b>에이전트의 결과도 사람이 마지막에 확인함. 미리보기에서는 조건을 한 번에 모아 답함. 삭제한 에이전트는 되돌릴 수 없음</b></p>
+      <p class="src">출처: OpenAI 도움말 ChatGPT Workspace Agents for Enterprise and Business. 2026. 12. 13. 조회</p>
+      <aside class="notes">ChatGPT Business 계정의 사이드바에 있는 ‘에이전트’ 메뉴로 만드는 워크스페이스 에이전트를 다룸. 도움말의 설명은 “ChatGPT workspace agents let you build agents for repeatable tasks and workflows in ChatGPT.”임. 2026. 12. 13. 강사 계정에서 두 에이전트를 슬라이드의 프롬프트 그대로 만들어 시험함. 만든 순서: ‘에이전트’ 화면의 ‘에이전트 만들기’를 누름. ‘에이전트에게 무엇을 시킬까요?’ 입력란에 프롬프트를 보냄. 13초쯤 뒤 ChatGPT가 구성안을 여섯 줄로 보여 줌. “이 구성으로 만들어 주세요”라고 입력하면 1분쯤 걸려 이름, 아이콘, 지침이 채워짐. 구성안 아래의 같은 문구 링크는 눌러도 반응이 없어 직접 입력했음. 이때 화면 위에는 ‘게시되지 않은 초안’이라고 표시됨. ‘미리보기’에서 시험한 뒤 파란 ‘만들기’ 단추를 눌러야 사이드바의 에이전트 목록에 나타남. 미리보기에는 ‘나만 볼 수 있음’이라고 표시됨. 회식 장소 담당 시험 결과: “다음 주 목요일 회식 장소 잡아 줘”를 보내자 날짜를 12월 17일로 계산하고 인원과 예산, 지역, 못 먹는 음식, 시작 시간을 되물음. 조건을 두 번에 나눠 답하자 이미 답한 인원과 예산을 다시 물었음. 미리보기는 메시지마다 따로 실행되는 것으로 보임. 조건을 한 번에 모아 보내자 2분 안에 식당 세 곳의 비교표, 1순위 추천, 매장 확인 체크리스트, 팀 공지 문구를 냄. 가격과 단체석 가운데 확인하지 못한 항목은 ‘매장 확인 필요’로 적었음. “1순위 식당으로 예약해 줘”에는 “직접 예약을 진행할 수는 없지만”이라고 답함. 표에 나온 식당 이름과 가격은 강사가 원문에서 대조하지 않았음. 출처 확인 담당 시험 결과: 헌법 제41조, 제42조, 제47조를 옮긴 문장 다섯 개 가운데 둘을 일부러 틀리게 쓴 초안을 메시지에 붙여 넣음. 임기 4년을 5년으로, 임시회 회기 30일을 60일로 바꿈. 결과는 검증 대상 5건, 일치 3건, 불일치 2건, 확인 불가 0건이었고 틀린 두 문장을 정확히 찾음. 판정마다 국가법령정보센터 조문 주소와 원문 문장을 붙임. 정답은 법령 MCP로 조회한 조문과 대조함. 초안과 정답 파일은 ‘실습파일_강사 예비’ 폴더의 출처확인_실습초안.txt와 출처확인_실습초안_정답.txt임. 수치가 엑셀 첨부 파일 안에만 있는 초안으로 먼저 시험했을 때는 31초 만에 틀린 문장 두 개를 ‘확인 불가’로 판정했음. 에이전트가 열지 못한 자료는 확인 불가로 남고, 그 문장은 사람이 직접 확인해야 함. 일반 채팅과의 비교는 시험하지 않았음. 에이전트 삭제는 되돌릴 수 없음(“Deleting an agent permanently removes it. This action cannot be undone.”). 에이전트 실행에 워크스페이스 크레딧이 쓰일 수 있음. 교육생이 같은 계정을 쓰면 에이전트 이름이 겹치므로 이름 뒤에 자리 번호를 붙이게 함. 출처 주소: help.openai.com/en/articles/20001143</aside>
+    </section>
+
+    <section class="slide" data-sid="s76-8">
+      <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">15:55~16:30</div></div>
+      <h2>내 <em>에이전트</em> 기획하고 만들기<span class="kind k-lab">실습</span></h2>
+      <p class="lead">반복되는 일이나 번거로운 일을 <mark>ChatGPT의 질문에 답하며</mark> 정리하면 에이전트 기획안이 완성됨</p>
+      <div class="grid-2">
+<div class="col"><p class="colh">진행 순서</p>
+<div class="flow col">
+        <div class="step"><b>1</b>새 채팅에서 성능이 높은 모델을 고르고 기획 프롬프트를 보냄</div>
+        <div class="step"><b>2</b>ChatGPT의 질문에 한 번에 하나씩 답함</div>
+        <div class="step"><b>3</b>완성된 기획안에서 처리 순서와 금지 사항을 확인함</div>
+        <div class="step"><b>4</b>‘에이전트 만들기’ 입력란에 기획안의 마지막 문단을 붙여 넣음</div>
+        <div class="step"><b>5</b>‘미리보기’에서 시험하고 ‘만들기’를 누름</div>
+      </div>
+<p class="colh">기획안의 구성</p>
+<table class="tight">
+<thead><tr><th style="width:28%">항목</th><th>예: 회식 장소 담당</th></tr></thead>
+<tbody>
+<tr><td class="em">하는 일</td><td>조건에 맞는 식당 세 곳을 찾아 비교함</td></tr>
+<tr><td class="em">처리 순서</td><td>조건 확인, 검색, 비교표 작성, 공지 문구 작성</td></tr>
+<tr><td class="em">금지 사항</td><td>예약과 결제는 하지 않음</td></tr>
+<tr><td class="em">확인 시점</td><td>사용자가 비교표를 확인한 뒤 직접 예약함</td></tr>
+</tbody>
+</table></div>
+<div class="col"><p class="colh">기획 프롬프트</p>
+<div class="prompt">
+        <div class="ph"><span class="pchip">프롬프트</span><span class="phint">새 채팅 입력창에 입력 · 질문에 답하며 기획안 작성</span></div>
+        <p>제가 쓸 에이전트의 기획안을 함께 작성하고 싶습니다. 저에게 한 번에 하나씩 질문해 주세요. 첫 질문은 “일상이나 업무에서 자주 반복하는 일이나 번거로운 일은 무엇인가요?”로 시작해 주세요. 이어서 그 일의 처리 순서, 필요한 자료, 원하는 결과물, 에이전트가 하면 안 되는 일, 제가 확인할 시점을 차례로 물어 주세요. 제 답이 모호하면 예시를 들어 다시 물어 주세요. 답을 모두 받으면 에이전트 이름, 하는 일, 처리 순서, 금지 사항, 확인 시점을 표로 정리해 주세요. 마지막 문단에는 ‘에이전트 만들기’ 입력란에 그대로 붙여 넣을 문장을 써 주세요.</p>
+        <span class="send">↑</span>
+      </div>
+<div class="card model-tip"><h3>모델 선택과 토큰 절약</h3>
+<ul class="mini"><li>기획안 작성에는 성능이 높은 모델을 사용함</li><li>기획안대로 에이전트를 만드는 단계에는 저렴한 모델을 사용함</li><li>기획이 끝난 뒤에는 저렴한 모델로도 같은 결과가 나오므로 토큰 비용이 줄어듦</li></ul></div>
+</div>
+</div>
+      <aside class="notes">앞 장의 두 예시를 본 뒤 교육생이 자기 에이전트를 만드는 실습임. 바로 만들기 어려운 교육생을 위해 ChatGPT가 먼저 질문하게 하는 프롬프트를 둠. 첫 질문은 일상이나 업무에서 반복되는 일과 번거로운 일을 묻는 것으로 시작함. 기획안의 마지막 문단을 ‘에이전트 만들기’ 입력란에 붙여 넣으면 앞 장과 같은 순서로 에이전트가 만들어짐. 프롬프트는 강사가 쓴 문장이며 2026. 12. 13. 기준으로 ChatGPT에서 실행해 보지 않았음. 기획에는 성능이 높은 모델을, 만드는 단계에는 저렴한 모델을 쓰면 비용이 줄어든다는 내용은 강사의 경험에 따른 안내임. 에이전트 빌더에서 모델을 고르는 위치와 Business 계정에서 모델에 따라 사용량이 다르게 계산되는지는 확인하지 않았음. 저렴한 모델로 같은 결과가 나오는지도 이 실습에서 시험하지 않았음. 실습에는 공개 자료와 가상 자료만 넣음. 교육생이 같은 계정을 쓰면 에이전트 이름 뒤에 자리 번호를 붙이게 함.</aside>
+    </section>
 
     <section class="slide closing" data-sid="s97">
       <span class="cl-kicker">마치며</span>
@@ -2687,7 +2880,7 @@ a.url{text-decoration:underline;text-underline-offset:2px;cursor:pointer}
     <section class="slide" data-sid="s96">
       <div class="trk"><div class="trk-ch"><span class="">도입</span><span class="">원리와 한계</span><span class="">1 업무 지시</span><span class="">2 결과 검증</span><span class="">3 정보보호</span><span class="">4 프로젝트</span><span class="">5 엑셀 분석</span><span class="on">6 스킬</span></div><div class="trk-time">부록</div></div>
       <h2><em>참고</em> 문헌과 주소</h2>
-      <div class="refs"><div class="rg"><p class="colh">국회와 정부 자료</p><ul><li>국회사무처 기획조정실 디지털정책담당관실, 「생성형 AI서비스 이용 시 유의사항」</li><li>국가정보원(2023. 6.), 「챗GPT 등 생성형 AI 활용 보안 가이드라인」</li><li>국회공무원 복무규정(2026. 1. 12. 시행) 본문과 별표 3</li><li>국회입법조사처, NARS 입법·정책 162호</li><li>행정안전부, 「행정업무운영 편람」</li><li>법령 원문 <a class="url" href="https://law.go.kr" target="_blank" rel="noopener">law.go.kr</a></li></ul></div><div class="rg"><p class="colh">OpenAI 도움말과 글</p><ul><li>사용자 지정 지침 <a class="url" href="https://help.openai.com/en/articles/8096356" target="_blank" rel="noopener">help.openai.com/en/articles/8096356</a></li><li>데이터 관리 Data Controls FAQ <a class="url" href="https://help.openai.com/en/articles/7730893" target="_blank" rel="noopener">help.openai.com/en/articles/7730893</a></li><li>How your data is used to improve model performance <a class="url" href="https://help.openai.com/en/articles/5722486" target="_blank" rel="noopener">help.openai.com/en/articles/5722486</a></li><li>Prompt engineering best practices for ChatGPT <a class="url" href="https://help.openai.com/en/articles/10032626" target="_blank" rel="noopener">help.openai.com/en/articles/10032626</a></li><li>Projects in ChatGPT <a class="url" href="https://help.openai.com/en/articles/10169521" target="_blank" rel="noopener">help.openai.com/en/articles/10169521</a></li><li>스킬 <a class="url" href="https://help.openai.com/en/articles/20001066" target="_blank" rel="noopener">help.openai.com/en/articles/20001066</a></li><li>예약 작업 <a class="url" href="https://help.openai.com/en/articles/10291617" target="_blank" rel="noopener">help.openai.com/en/articles/10291617</a></li><li>Best practices for prompt engineering with the OpenAI API</li><li>ChatGPT Work and Codex · ChatGPT Business models and limits · GPT-6 and other models in ChatGPT</li><li>ChatGPT for Excel and Google Sheets · ChatGPT for PowerPoint · Using the built-in browser in the ChatGPT desktop app</li><li>Does ChatGPT tell the truth? · How to delete and archive chats in ChatGPT · How OpenAI handles data in consumer services</li><li>「언어 모델이 환각을 일으키는 이유」(2025. 9. 5.)</li><li>“Helping people when they need it most”(2025. 8. 26.)</li><li>「더 많은 사용자가 ChatGPT에서 dot을 만납니다」(2026. 12. 2.)</li></ul></div><div class="rg"><p class="colh">Anthropic 문서와 글</p><ul><li>Prompting best practices · Context windows</li><li>Claude Code 공식 문서 「Best practices for Claude Code」</li><li>「Why do AI models hallucinate?」</li><li>“Effective context engineering for AI agents”(2025. 9. 29.)</li><li>Anthropic Education Report, The AI Fluency Index(2026. 2. 23.)</li><li>agent evals(2026. 1. 9.) · 개인 조언 대화 실측(2026)</li><li>Anthropic Academy, AI Capabilities and Limitations</li></ul></div><div class="rg"><p class="colh">논문과 보고서</p><ul><li>Karpathy, Intro to Large Language Models</li><li>Kalai 외(2025), Why Language Models Hallucinate</li><li>Son 외, KMMLU(NAACL 2025)</li><li>Laban 외(2025), LLMs Get Lost In Multi-Turn Conversation, arXiv:2505.06120</li><li>Huang 외(ICLR 2024) · Sharma 외(2023), Towards Understanding Sycophancy</li><li>Brown 외(2020), GPT-3</li><li>Basil 외(2025), Prompting Science Report 4 · Meincke 외(2025), Prompting Science Report 3</li><li>Panickssery 외(2024), LLM Evaluators Recognize and Favor Their Own Generations, NeurIPS 2024</li><li>Kim 외(2025), Correlated Errors in Large Language Models, ICML 2025</li><li>METR(2025. 7. 10.) · Dell’Acqua 외(Organization Science 2026)</li><li>HBS AI Institute(2026. 4.), Falling Asleep at the Wheel · McKinsey(2025. 11.)</li><li>Tow Center(2025. 3. 6.) · Rao 외(2026)</li><li>Microsoft Bing Blogs(2023. 2. 15., 2. 17., 3. 14.)</li></ul></div><div class="rg"><p class="colh">강의자료</p><ul><li>박주이, 한양대 신흥기술영향평가세미나 2주차, 5주차, 13주차</li></ul></div><div class="rg"><p class="colh">스킬, MCP, 누리집 주소</p><ul><li>ChatGPT 스킬 화면 <a class="url" href="https://chatgpt.com/skills" target="_blank" rel="noopener">https://chatgpt.com/skills</a></li><li>ChatGPT 플러그인 화면 <a class="url" href="https://chatgpt.com/plugins" target="_blank" rel="noopener">https://chatgpt.com/plugins</a></li><li>교정교열 스킬 <a class="url" href="https://github.com/parkjui92/paper-proofread" target="_blank" rel="noopener">https://github.com/parkjui92/paper-proofread</a></li><li>법령 MCP <a class="url" href="https://github.com/chrisryugj/korean-law-mcp" target="_blank" rel="noopener">https://github.com/chrisryugj/korean-law-mcp</a></li><li>법령 MCP 연결 주소 <a class="url" href="https://mcp.gomdori.app/law" target="_blank" rel="noopener">https://mcp.gomdori.app/law</a></li><li>kordoc <a class="url" href="https://github.com/chrisryugj/kordoc" target="_blank" rel="noopener">https://github.com/chrisryugj/kordoc</a></li><li>공개 스킬 모음 <a class="url" href="https://github.com/anthropics/skills" target="_blank" rel="noopener">https://github.com/anthropics/skills</a></li><li>K-Skill <a class="url" href="https://github.com/NomaDamas/k-skill" target="_blank" rel="noopener">https://github.com/NomaDamas/k-skill</a></li><li>스킬 마켓플레이스 <a class="url" href="https://skillsmp.com/" target="_blank" rel="noopener">https://skillsmp.com/</a></li><li>모두의 공공AX 사례 아카이브 <a class="url" href="https://hollobit.github.io/PAX/" target="_blank" rel="noopener">https://hollobit.github.io/PAX/</a></li></ul></div></div>
+      <div class="refs"><div class="rg"><p class="colh">국회와 정부 자료</p><ul><li>국회사무처 기획조정실 디지털정책담당관실, 「생성형 AI서비스 이용 시 유의사항」</li><li>국가정보원(2023. 6.), 「챗GPT 등 생성형 AI 활용 보안 가이드라인」</li><li>국회공무원 복무규정(2026. 1. 12. 시행) 본문과 별표 3</li><li>국회입법조사처, NARS 입법·정책 162호</li><li>행정안전부, 「행정업무운영 편람」</li><li>법령 원문 <a class="url" href="https://law.go.kr" target="_blank" rel="noopener">law.go.kr</a></li></ul></div><div class="rg"><p class="colh">OpenAI 도움말과 글</p><ul><li>사용자 지정 지침 <a class="url" href="https://help.openai.com/en/articles/8096356" target="_blank" rel="noopener">help.openai.com/en/articles/8096356</a></li><li>데이터 관리 Data Controls FAQ <a class="url" href="https://help.openai.com/en/articles/7730893" target="_blank" rel="noopener">help.openai.com/en/articles/7730893</a></li><li>How your data is used to improve model performance <a class="url" href="https://help.openai.com/en/articles/5722486" target="_blank" rel="noopener">help.openai.com/en/articles/5722486</a></li><li>Prompt engineering best practices for ChatGPT <a class="url" href="https://help.openai.com/en/articles/10032626" target="_blank" rel="noopener">help.openai.com/en/articles/10032626</a></li><li>Projects in ChatGPT <a class="url" href="https://help.openai.com/en/articles/10169521" target="_blank" rel="noopener">help.openai.com/en/articles/10169521</a></li><li>스킬 <a class="url" href="https://help.openai.com/en/articles/20001066" target="_blank" rel="noopener">help.openai.com/en/articles/20001066</a></li><li>예약 작업 <a class="url" href="https://help.openai.com/en/articles/10291617" target="_blank" rel="noopener">help.openai.com/en/articles/10291617</a></li><li>Best practices for prompt engineering with the OpenAI API</li><li>ChatGPT Work and Codex · ChatGPT Business models and limits · GPT-6 and other models in ChatGPT</li><li>ChatGPT for Excel and Google Sheets · ChatGPT for PowerPoint · Using the built-in browser in the ChatGPT desktop app</li><li>Does ChatGPT tell the truth? · How to delete and archive chats in ChatGPT · How OpenAI handles data in consumer services</li><li>「언어 모델이 환각을 일으키는 이유」(2025. 9. 5.)</li><li>“Helping people when they need it most”(2025. 8. 26.)</li><li>「더 많은 사용자가 ChatGPT에서 dot을 만납니다」(2026. 12. 2.)</li></ul></div><div class="rg"><p class="colh">Anthropic 문서와 글</p><ul><li>Prompting best practices · Context windows</li><li>Claude Code 공식 문서 「Best practices for Claude Code」</li><li>「Why do AI models hallucinate?」</li><li>“Effective context engineering for AI agents”(2025. 9. 29.)</li><li>Anthropic Education Report, The AI Fluency Index(2026. 2. 23.)</li><li>agent evals(2026. 1. 9.) · 개인 조언 대화 실측(2026)</li><li>Anthropic Academy, AI Capabilities and Limitations</li></ul></div><div class="rg"><p class="colh">논문과 보고서</p><ul><li>Karpathy, Intro to Large Language Models</li><li>Kalai 외(2025), Why Language Models Hallucinate</li><li>Son 외, KMMLU(NAACL 2025)</li><li>Laban 외(2025), LLMs Get Lost In Multi-Turn Conversation, arXiv:2505.06120</li><li>Huang 외(ICLR 2024) · Sharma 외(2023), Towards Understanding Sycophancy</li><li>Brown 외(2020), GPT-3</li><li>Basil 외(2025), Prompting Science Report 4 · Meincke 외(2025), Prompting Science Report 3</li><li>Panickssery 외(2024), LLM Evaluators Recognize and Favor Their Own Generations, NeurIPS 2024</li><li>Kim 외(2025), Correlated Errors in Large Language Models, ICML 2025</li><li>METR(2025. 7. 10.) · Dell’Acqua 외(Organization Science 2026)</li><li>HBS AI Institute(2026. 4.), Falling Asleep at the Wheel · McKinsey(2025. 11.)</li><li>Tow Center(2025. 3. 6.) · Rao 외(2026)</li><li>Microsoft Bing Blogs(2023. 2. 15., 2. 17., 3. 14.)</li></ul></div><div class="rg"><p class="colh">스킬, MCP, 누리집 주소</p><ul><li>ChatGPT 스킬 화면 <a class="url" href="https://chatgpt.com/skills" target="_blank" rel="noopener">https://chatgpt.com/skills</a></li><li>ChatGPT 플러그인 화면 <a class="url" href="https://chatgpt.com/plugins" target="_blank" rel="noopener">https://chatgpt.com/plugins</a></li><li>교정교열 스킬 <a class="url" href="https://github.com/parkjui92/paper-proofread" target="_blank" rel="noopener">https://github.com/parkjui92/paper-proofread</a></li><li>법령 MCP <a class="url" href="https://github.com/chrisryugj/korean-law-mcp" target="_blank" rel="noopener">https://github.com/chrisryugj/korean-law-mcp</a></li><li>법령 MCP 연결 주소 <a class="url" href="https://mcp.gomdori.app/law" target="_blank" rel="noopener">https://mcp.gomdori.app/law</a></li><li>kordoc <a class="url" href="https://github.com/chrisryugj/kordoc" target="_blank" rel="noopener">https://github.com/chrisryugj/kordoc</a></li><li>공개 스킬 모음 <a class="url" href="https://github.com/anthropics/skills" target="_blank" rel="noopener">https://github.com/anthropics/skills</a></li><li>K-Skill <a class="url" href="https://github.com/NomaDamas/k-skill" target="_blank" rel="noopener">https://github.com/NomaDamas/k-skill</a></li><li>스킬 마켓플레이스 <a class="url" href="https://skillsmp.com/" target="_blank" rel="noopener">https://skillsmp.com/</a></li><li>모두의 공공AX 사례 아카이브 <a class="url" href="https://hollobit.github.io/PAX/" target="_blank" rel="noopener">https://hollobit.github.io/PAX/</a></li></ul></div></div>
       <aside class="notes">각 장의 출처 줄과 본문에 적힌 문헌과 주소를 한 장에 모은 것임. 장에 적힌 표기를 그대로 옮겼고 새로 찾아 보탠 서지 정보는 없음. 발표자 노트에만 적힌 시험 링크는 넣지 않았음. 국회사무처 담당자에게 받은 직렬별 내부 자료는 넣지 않았음. 도움말 주소는 강의 전에 한 번 더 열어 확인함.</aside>
     </section>
     <section class="slide closing thanks" data-sid="s99">
