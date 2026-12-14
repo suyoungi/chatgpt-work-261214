@@ -10,7 +10,7 @@
 
 | 강의자료 열기 | 실습 파일 한 번에 받기 |
 |:---:|:---:|
-| **[https://suyoungi.github.io/chatgpt-work-261214/deck.html](https://suyoungi.github.io/chatgpt-work-261214/deck.html)** | **[practice-files-261214.zip](https://suyoungi.github.io/chatgpt-work-261214/practice-files-261214.zip)** |
+| **[https://suyoungi.github.io/chatgpt-work-261214/deck.html](https://suyoungi.github.io/chatgpt-work-261214/deck.html)** | **[practice-files-261214.zip](https://suyoungi.github.io/chatgpt-work-261214/practice-files-261214.zip?v=1214b)** |
 
 ## 오늘의 순서
 
