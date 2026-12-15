@@ -8,9 +8,9 @@
 
 위 그림을 누르면 영상이 재생되는 첫 화면이 열립니다. 영상 속 인물 24명은 가상 인물입니다.
 
-| 강의자료 열기 | 실습 파일 한 번에 받기 |
-|:---:|:---:|
-| **[https://suyoungi.github.io/chatgpt-work-261214/deck.html](https://suyoungi.github.io/chatgpt-work-261214/deck.html)** | **[practice-files-261214.zip](https://suyoungi.github.io/chatgpt-work-261214/practice-files-261214.zip?v=1214b)** |
+| 강의자료 열기 | 실습 파일 한 번에 받기 | 강의자료 PDF 받기 |
+|:---:|:---:|:---:|
+| **[https://suyoungi.github.io/chatgpt-work-261214/deck.html](https://suyoungi.github.io/chatgpt-work-261214/deck.html)** | **[practice-files-261214.zip](https://suyoungi.github.io/chatgpt-work-261214/practice-files-261214.zip?v=1214b)** | **[2026년 신임실무자(9급) 교육(생성형 AI 업무활용) 강의자료.pdf](https://suyoungi.github.io/chatgpt-work-261214/2026%EB%85%84%20%EC%8B%A0%EC%9E%84%EC%8B%A4%EB%AC%B4%EC%9E%90%289%EA%B8%89%29%20%EA%B5%90%EC%9C%A1%28%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%97%85%EB%AC%B4%ED%99%9C%EC%9A%A9%29%20%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C.pdf)** |
 
 ## 오늘의 순서
 
